@@ -1,0 +1,39 @@
+{# 
+  Jinja2 Template: Panel Container Component
+  Transforms AEM Forms 6.5 panel/rootPanel to CS panelcontainer
+  
+  Input variables:
+    - name: Component name
+    - title: jcr:title value
+    - cssClass: CSS class
+    - layout: Layout type (responsiveGrid, etc.)
+    - hideTitle: Whether to hide the title
+    - visible: Visibility flag
+    - enabled: Enabled flag
+    - children: Child components (rendered separately)
+#}
+<{{ node_name | default('panelcontainer') }}
+    jcr:primaryType="nt:unstructured"
+    jcr:title="{{ title }}"
+    sling:resourceType="{{ resource_type | default('abbviecloudforms/components/adaptiveForm/panelcontainer') }}"
+    {% if cssClass %}cssClass="{{ cssClass }}"{% endif %}
+    enabled="{{ enabled | default('{Boolean}true') }}"
+    fieldType="panel"
+    hideTitle="{{ hideTitle | default('true') }}"
+    layout="{{ layout | default('responsiveGrid') }}"
+    name="{{ name }}"
+    readOnly="{{ readOnly | default('{Boolean}false') }}"
+    repeatable="{{ repeatable | default('false') }}"
+    textIsRich="[true,true,true]"
+    visible="{{ visible | default('{Boolean}true') }}"
+    wrapData="{{ wrapData | default('{Boolean}false') }}">
+    {% if children %}
+    {{ children }}
+    {% endif %}
+    {% if rules %}
+    <fd:rules
+        jcr:primaryType="nt:unstructured"
+        {% if rules.visible %}fd:visible="{{ rules.visible }}"{% endif %}
+        validationStatus="valid"/>
+    {% endif %}
+</{{ node_name | default('panelcontainer') }}>

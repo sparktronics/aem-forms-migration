@@ -1,0 +1,857 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:rep="internal" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:fd="http://www.adobe.com/aemfd/fd/1.0"
+    jcr:mixinTypes="[rep:AccessControllable]"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:conf="/conf/abbviecloudforms"
+        cq:deviceGroups="[/etc/mobile/groups/responsive]"
+        cq:isDelivered="{Boolean}false"
+        cq:lastModified="{Date}2025-09-26T09:48:14.202Z"
+        cq:lastModifiedBy="manuel.vara@cognizant.com"
+        cq:lastReplicated="{Date}2025-09-17T16:57:03.595Z"
+        cq:lastReplicated_publish="{Date}2025-09-17T16:57:03.595Z"
+        cq:lastReplicatedBy="sureshbabu.adiandhra@abbvie.com"
+        cq:lastReplicatedBy_publish="sureshbabu.adiandhra@abbvie.com"
+        cq:lastReplicationAction="Activate"
+        cq:lastReplicationAction_publish="Activate"
+        cq:template="/conf/abbviecloudforms/settings/wcm/templates/apigee-baseregistration"
+        fd:ignoreTranslationInvalidation="{Boolean}true"
+        jcr:language="en"
+        jcr:mixinTypes="[]"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Lastacaft Coupon"
+        sling:configRef="/conf/forms/admp/lastacaft/lastacaft-Coupon/"
+        sling:resourceType="abbviecloudforms/components/adaptiveForm/page">
+        <guideContainer
+            fd:autoSaveStrategyType="time"
+            fd:version="2.1"
+            jcr:lastModified="{Date}2025-09-03T13:46:36.088Z"
+            jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="abbviecloudforms/components/adaptiveForm/formcontainer"
+            actionType="abbviecloudforms/custom_submit_actions/apigee-api-submit"
+            brandName="fm-brandname-lastacraftcom"
+            clientLibRef="abbvie.forms.customfn"
+            dorType="none"
+            fieldType="form"
+            formAction="Registration"
+            redirect="/content/dam/lastacaft/pdf/US-LAS-240001_Lastacaft.com_Coupon.pdf"
+            schemaRef="/content/dam/formsanddocuments-fdm/abbviecloudforms/admp/apigee/apigee-registration"
+            schemaType="formdatamodel"
+            specVersion="0.15.2"
+            textIsRich="true"
+            thankYouMessage="&lt;p>Thank you for submitting the form.&lt;/p>&#xd;&#xa;"
+            thankYouOption="page"
+            themeRef="/conf/global/frontend/deployments/lastacaft-forms/lastacaft-forms-1.1.0-1756804961-4df7ba2"
+            title="Lastacaft Coupon"
+            version="V1">
+            <panelcontainer_82795
+                jcr:lastModified="{Date}2025-06-04T07:32:52.816Z"
+                jcr:lastModifiedBy="jonas.furrer@ajila.com"
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Generic Error Fragment"
+                sling:resourceType="abbviecloudforms/components/adaptiveForm/panelcontainer"
+                cssClass="generic-error-codes"
+                enabled="{Boolean}true"
+                fieldType="panel"
+                hideTitle="true"
+                name="Generic-Error-Fragment"
+                readOnly="{Boolean}false"
+                repeatable="false"
+                textIsRich="[true,true,true]"
+                visible="{Boolean}false"
+                wrapData="{Boolean}false">
+                <text
+                    jcr:lastModified="{Date}2025-06-09T14:16:57.146Z"
+                    jcr:lastModifiedBy="Anja.amrein@ajila.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Text"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/text"
+                    cssClass="generic-error-message err--label margin-bottom-10"
+                    fieldType="plain-text"
+                    name="textdraw1574116280984"
+                    textIsRich="true"
+                    unboundFormElement="{Boolean}false"
+                    value="&lt;p>Unable to process the request, please re-try in sometime.&lt;/p>&#xd;&#xa;"
+                    visible="{Boolean}true"/>
+            </panelcontainer_82795>
+            <panelcontainer_993740473
+                jcr:lastModified="{Date}2025-07-07T18:32:20.880Z"
+                jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                jcr:primaryType="nt:unstructured"
+                jcr:title="User Info"
+                sling:resourceType="abbviecloudforms/components/adaptiveForm/panelcontainer"
+                enabled="{Boolean}true"
+                fieldType="panel"
+                hideTitle="true"
+                layout="responsiveGrid"
+                name="userInfoPanel"
+                readOnly="{Boolean}false"
+                repeatable="false"
+                textIsRich="[true,true,true]"
+                visible="{Boolean}true"
+                wrapData="{Boolean}false">
+                <panelcontainer
+                    jcr:created="{Date}2025-09-02T12:11:22.002Z"
+                    jcr:createdBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:lastModified="{Date}2025-09-02T12:46:36.619Z"
+                    jcr:lastModifiedBy="niharika.samadam@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Panel"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/panelcontainer"
+                    enabled="{Boolean}true"
+                    fieldType="panel"
+                    hideTitle="true"
+                    layout="responsiveGrid"
+                    name="namePanel"
+                    readOnly="{Boolean}false"
+                    repeatable="false"
+                    textIsRich="[true,true,true]"
+                    visible="{Boolean}true"
+                    wrapData="{Boolean}false">
+                    <firstname
+                        fd:customPropertySelect="[1748264387315]"
+                        jcr:lastModified="{Date}2025-09-09T14:17:08.765Z"
+                        jcr:lastModifiedBy="pritish.dhimole@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="First Name"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/firstname"
+                        autocomplete="off"
+                        cssClass="validation"
+                        dataRef="$.Registration.Consumer.FirstName"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        mandatoryMessage="Please enter your first name."
+                        maxLength="30"
+                        name="firstNameTextbox"
+                        readOnly="{Boolean}false"
+                        required="true"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        validateExpMessage="Invalid first name entered."
+                        validationExpression="baseValidateFirstName($field.$value) == true() "
+                        visible="{Boolean}true">
+                        <cq:responsive jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="5"/>
+                            <phone
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="12"/>
+                            <tablet
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="4"/>
+                        </cq:responsive>
+                        <fd:rules
+                            fd:validate="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VALIDATE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.userInfoPanel.firstNameTextbox&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;name&quot;:&quot;firstNameTextbox&quot;}}\,{&quot;nodeName&quot;:&quot;Using&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;Expression&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPARISON_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;EXPRESSION&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;baseValidateFirstName&quot;\,&quot;displayName&quot;:&quot;baseValidateFirstName&quot;\,&quot;type&quot;:&quot;BOOLEAN&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[{&quot;type&quot;:&quot;STRING&quot;\,&quot;name&quot;:&quot;firstName&quot;\,&quot;description&quot;:&quot;firstName&quot;\,&quot;isMandatory&quot;:true}]\,&quot;impl&quot;:&quot;$0($1)&quot;}\,&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.userInfoPanel.firstNameTextbox&quot;\,&quot;displayName&quot;:&quot;First Name&quot;\,&quot;type&quot;:&quot;STRING&quot;\,&quot;displayPath&quot;:&quot;FORM/User Info/First Name/&quot;\,&quot;name&quot;:&quot;firstNameTextbox&quot;\,&quot;parent&quot;:&quot;$form.userInfoPanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}}]}}\,{&quot;nodeName&quot;:&quot;OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;IS_TRUE&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:null}}]}\,&quot;nested&quot;:false}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;baseValidateFirstName($field.$value) == true() &quot;\,&quot;eventName&quot;:&quot;Validate&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                            jcr:primaryType="nt:unstructured"
+                            validationStatus="valid"/>
+                        <fd:events jcr:primaryType="nt:unstructured"/>
+                    </firstname>
+                    <lastname
+                        fd:customPropertySelect="[1748264440645]"
+                        jcr:lastModified="{Date}2025-09-09T14:17:22.984Z"
+                        jcr:lastModifiedBy="pritish.dhimole@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Last Name"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/lastname"
+                        autocomplete="off"
+                        cssClass="validation"
+                        dataRef="$.Registration.Consumer.LastName"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        mandatoryMessage="Please enter your last name."
+                        maxLength="25"
+                        name="lastNameTextbox"
+                        readOnly="{Boolean}false"
+                        required="true"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        validateExpMessage="Invalid last name entered."
+                        validationExpression="baseValidateLastName($field.$value) == true() "
+                        visible="{Boolean}true">
+                        <cq:responsive jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                offset="1"
+                                width="5"/>
+                            <phone
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="12"/>
+                            <tablet
+                                jcr:primaryType="nt:unstructured"
+                                offset="4"
+                                width="4"/>
+                        </cq:responsive>
+                        <fd:rules
+                            fd:validate="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VALIDATE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.userInfoPanel.lastNameTextbox&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;name&quot;:&quot;lastNameTextbox&quot;}}\,{&quot;nodeName&quot;:&quot;Using&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;Expression&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPARISON_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;EXPRESSION&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;baseValidateLastName&quot;\,&quot;displayName&quot;:&quot;baseValidateLastName&quot;\,&quot;type&quot;:&quot;BOOLEAN&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[{&quot;type&quot;:&quot;STRING&quot;\,&quot;name&quot;:&quot;lastName&quot;\,&quot;description&quot;:&quot;lastName&quot;\,&quot;isMandatory&quot;:true}]\,&quot;impl&quot;:&quot;$0($1)&quot;}\,&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.userInfoPanel.lastNameTextbox&quot;\,&quot;displayName&quot;:&quot;Last Name&quot;\,&quot;type&quot;:&quot;STRING&quot;\,&quot;displayPath&quot;:&quot;FORM/User Info/Last Name/&quot;\,&quot;name&quot;:&quot;lastNameTextbox&quot;\,&quot;parent&quot;:&quot;$form.userInfoPanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}}]}}\,{&quot;nodeName&quot;:&quot;OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;IS_TRUE&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:null}}]}\,&quot;nested&quot;:false}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;baseValidateLastName($field.$value) == true() &quot;\,&quot;eventName&quot;:&quot;Validate&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                            jcr:primaryType="nt:unstructured"
+                            validationStatus="valid"/>
+                        <fd:events jcr:primaryType="nt:unstructured"/>
+                    </lastname>
+                </panelcontainer>
+                <panelcontainer_1210693577
+                    jcr:created="{Date}2025-09-02T12:12:42.196Z"
+                    jcr:createdBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:lastModified="{Date}2025-09-02T12:49:30.491Z"
+                    jcr:lastModifiedBy="niharika.samadam@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Panel"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/panelcontainer"
+                    enabled="{Boolean}true"
+                    fieldType="panel"
+                    hideTitle="true"
+                    layout="responsiveGrid"
+                    name="emailZipCodePanel"
+                    readOnly="{Boolean}false"
+                    repeatable="false"
+                    textIsRich="[true,true,true]"
+                    visible="{Boolean}true"
+                    wrapData="{Boolean}false">
+                    <emailinput
+                        fd:customPropertySelect="[1749715292540]"
+                        jcr:lastModified="{Date}2025-09-12T03:54:27.011Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Email Address"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/emailinput"
+                        autocomplete="off"
+                        cssClass="validation abbv-email-keypad"
+                        dataRef="$.Registration.Consumer.Email.EmailAddress"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        mandatoryMessage="Please enter your email address."
+                        maxLength="70"
+                        name="emailAddressTextbox"
+                        readOnly="{Boolean}false"
+                        required="true"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        validateExpMessage="Please enter a valid email address."
+                        validationExpression="baseValidateEmail($field,'Please enter a valid email address.') == true() "
+                        visible="{Boolean}true">
+                        <cq:responsive jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="5"/>
+                            <phone
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="12"/>
+                            <tablet
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="3"/>
+                        </cq:responsive>
+                        <fd:rules
+                            fd:validate="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VALIDATE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.userInfoPanel.emailAddressTextbox&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;name&quot;:&quot;emailAddressTextbox&quot;}}\,{&quot;nodeName&quot;:&quot;Using&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;Expression&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPARISON_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;EXPRESSION&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;baseValidateEmail&quot;\,&quot;displayName&quot;:&quot;baseValidateEmail&quot;\,&quot;type&quot;:&quot;BOOLEAN&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[{&quot;type&quot;:&quot;OBJECT|AFCOMPONENT&quot;\,&quot;name&quot;:&quot;email&quot;\,&quot;description&quot;:&quot;email&quot;\,&quot;isMandatory&quot;:true}\,{&quot;type&quot;:&quot;STRING&quot;\,&quot;name&quot;:&quot;errMsg&quot;\,&quot;description&quot;:&quot;errMsg&quot;\,&quot;isMandatory&quot;:true}]\,&quot;impl&quot;:&quot;$0($1\,$2)&quot;}\,&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.userInfoPanel.emailAddressTextbox&quot;\,&quot;displayName&quot;:&quot;Email Address&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;displayPath&quot;:&quot;FORM/User Info/Email Address/&quot;\,&quot;name&quot;:&quot;emailAddressTextbox&quot;\,&quot;parent&quot;:&quot;$form.userInfoPanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}}\,{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;STRING_LITERAL&quot;\,&quot;value&quot;:&quot;Please enter a valid email address.&quot;}}]}}\,{&quot;nodeName&quot;:&quot;OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;IS_TRUE&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:null}}]}\,&quot;nested&quot;:false}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;baseValidateEmail($field\,'Please enter a valid email address.') == true() &quot;\,&quot;eventName&quot;:&quot;Validate&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                            jcr:primaryType="nt:unstructured"
+                            validationStatus="valid"/>
+                        <fd:events jcr:primaryType="nt:unstructured"/>
+                    </emailinput>
+                    <zip
+                        fd:customPropertySelect="[1748265154696]"
+                        jcr:created="{Date}2025-07-07T18:17:33.332Z"
+                        jcr:createdBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:lastModified="{Date}2025-09-12T08:23:56.518Z"
+                        jcr:lastModifiedBy="syedayasmeen.bano@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="ZIP Code"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/zip"
+                        autocomplete="off"
+                        cssClass="abbv-numbers-only"
+                        dataRef="$.Registration.Consumer.Address.Zipcode"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        mandatoryMessage="Please enter a valid ZIP code."
+                        maxLength="5"
+                        name="zipcodeTextBox"
+                        readOnly="{Boolean}false"
+                        required="true"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        validateExpMessage="Please enter a valid ZIP code."
+                        validationExpression="baseValidateZipcodeAndRestrictInvalidCharacters($field) == true() "
+                        visible="{Boolean}true">
+                        <cq:responsive jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                offset="1"
+                                width="5"/>
+                            <phone
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="12"/>
+                        </cq:responsive>
+                        <fd:rules
+                            fd:validate="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VALIDATE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.userInfoPanel.zipcodeTextBox&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;name&quot;:&quot;zipcodeTextBox&quot;}}\,{&quot;nodeName&quot;:&quot;Using&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;Expression&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPARISON_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;EXPRESSION&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;baseValidateZipcodeAndRestrictInvalidCharacters&quot;\,&quot;displayName&quot;:&quot;baseValidateZipcodeAndRestrictInvalidCharacters&quot;\,&quot;type&quot;:&quot;BOOLEAN&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[{&quot;type&quot;:&quot;STRING&quot;\,&quot;name&quot;:&quot;zipcode&quot;\,&quot;description&quot;:&quot;zipcode&quot;\,&quot;isMandatory&quot;:true}]\,&quot;impl&quot;:&quot;$0($1)&quot;}\,&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.userInfoPanel.zipcodeTextBox&quot;\,&quot;displayName&quot;:&quot;ZIP Code&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;displayPath&quot;:&quot;FORM/User Info/ZIP Code/&quot;\,&quot;name&quot;:&quot;zipcodeTextBox&quot;\,&quot;parent&quot;:&quot;$form.userInfoPanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}}]}}\,{&quot;nodeName&quot;:&quot;OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;IS_TRUE&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:null}}]}\,&quot;nested&quot;:false}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;baseValidateZipcodeAndRestrictInvalidCharacters($field) == true() &quot;\,&quot;eventName&quot;:&quot;Validate&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                            jcr:primaryType="nt:unstructured"
+                            validationStatus="valid"/>
+                        <fd:events jcr:primaryType="nt:unstructured"/>
+                    </zip>
+                </panelcontainer_1210693577>
+                <fd:rules jcr:primaryType="nt:unstructured"/>
+                <fd:events jcr:primaryType="nt:unstructured"/>
+            </panelcontainer_993740473>
+            <checkboxcampaignques
+                jcr:lastModified="{Date}2025-07-07T18:38:06.714Z"
+                jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Checkbox Campaign Question Panel"
+                sling:resourceType="abbviecloudforms/components/adaptiveForm/checkboxCampaignQuestionPanel"
+                enabled="{Boolean}true"
+                fieldType="panel"
+                hideTitle="true"
+                name="checkboxCampaignQuestion1Panel"
+                readOnly="{Boolean}false"
+                repeatable="false"
+                textIsRich="[true,true,true]"
+                visible="{Boolean}true"
+                wrapData="{Boolean}false">
+                <textinput_campaignId_1
+                    jcr:lastModified="{Date}2025-07-07T18:35:01.019Z"
+                    jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="cb Campaign Id 1"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                    dataRef="$.Registration.Campaign.Campaigns[0].CampaignId"
+                    default="0A382876-0F2D-41E5-BED5-96A1DB482D90"
+                    enabled="{Boolean}true"
+                    fieldType="text-input"
+                    hideTitle="false"
+                    name="cbCampaignId1"
+                    readOnly="{Boolean}false"
+                    textIsRich="[true,true,true]"
+                    unboundFormElement="{Boolean}false"
+                    visible="{Boolean}false"/>
+                <textinput_questionId_1
+                    jcr:lastModified="{Date}2025-07-07T18:35:42.105Z"
+                    jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="cb Question Id 1"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                    dataRef="$.Registration.Campaign.Campaigns[0].QuestionId"
+                    default="EC20A75F-99D7-496F-AEEC-D4090E3E8980"
+                    enabled="{Boolean}true"
+                    fieldType="text-input"
+                    hideTitle="false"
+                    name="cbQuestionId1"
+                    readOnly="{Boolean}false"
+                    textIsRich="[true,true,true]"
+                    unboundFormElement="{Boolean}false"
+                    visible="{Boolean}false"/>
+                <textinput_questionText_1
+                    jcr:lastModified="{Date}2025-07-07T18:38:31.139Z"
+                    jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="cb Question Text 1"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                    dataRef="$.Registration.Campaign.Campaigns[0].QuestionText"
+                    default="CRM Opt-in"
+                    enabled="{Boolean}true"
+                    fieldType="text-input"
+                    hideTitle="false"
+                    name="cbQuestionText1"
+                    readOnly="{Boolean}false"
+                    textIsRich="[true,true,true]"
+                    unboundFormElement="{Boolean}false"
+                    visible="{Boolean}false"/>
+                <checkbox
+                    jcr:created="{Date}2025-09-08T14:09:53.603Z"
+                    jcr:createdBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:lastModified="{Date}2025-09-09T04:48:43.811Z"
+                    jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="&lt;p>I consent to the collection, use, and disclosure of my health-related personal data to&amp;nbsp;receive communications from AbbVie regarding its products, programs, services, clinical&amp;nbsp;trials, research opportunities and for online targeted advertising, as further described in the&amp;nbsp;“&lt;a href=&quot;https://abbv.ie/PrivacyUseData&quot; title=&quot;How we may use Personal Data&quot; target=&quot;_blank&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;How we may use Personal Data&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;How we may use Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbv.ie/PrivacyUseData&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1757392297841&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;How we may use Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>How we may use Personal Data&lt;/a>,” “&lt;a href=&quot;https://abbv.ie/PrivacyDiscloseData&quot; title=&quot;How we disclose Personal Data&quot; target=&quot;_blank&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;How we disclose Personal Data&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;How we disclose Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbv.ie/PrivacyDiscloseData&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1757392297841&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;How we disclose Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>How we disclose Personal Data&lt;/a>,” and “&lt;a href=&quot;https://abbv.ie/PrivacyTrackingCollection&quot; title=&quot;Cookies and similar tracking and data collection technologies&quot; target=&quot;_blank&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Cookies and similar tracking and data collection technologies&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Cookies and similar tracking and data collection technologies&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbv.ie/PrivacyTrackingCollection&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1757393192300&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Cookies and similar tracking and data collection technologies&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>Cookies and similar tracking and data collection technologies&lt;/a>” sections of our&amp;nbsp;&lt;a href=&quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html&quot; title=&quot;Privacy Notice&quot; target=&quot;_blank&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1757393256682&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>Privacy Notice&lt;/a>. My consent is&amp;nbsp;required to process sensitive personal data under certain privacy laws, and I have the right to&amp;nbsp;withdraw my consent by visiting “&lt;a href=&quot;https://abbviemetadata.my.site.com/AbbvieDSRM&quot; title=&quot;Your Privacy Choices&quot; target=&quot;_blank&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbviemetadata.my.site.com/AbbvieDSRM&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1757393302217&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>Your Privacy Choices&lt;/a>” on AbbVie’s website.&lt;/p>&#xd;&#xa;"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/checkbox"
+                    checkedValue="yes"
+                    enabled="{Boolean}true"
+                    enableUncheckedValue="{Boolean}false"
+                    fieldType="checkbox"
+                    hideTitle="false"
+                    isTitleRichText="true"
+                    name="marketingOptinCheckbox"
+                    readOnly="{Boolean}false"
+                    textIsRich="[true]"
+                    type="string"
+                    unboundFormElement="{Boolean}false"
+                    uncheckedValue="off"
+                    visible="{Boolean}true">
+                    <fd:rules jcr:primaryType="nt:unstructured"/>
+                    <fd:events jcr:primaryType="nt:unstructured"/>
+                </checkbox>
+                <textinput
+                    jcr:created="{Date}2025-09-08T14:40:41.681Z"
+                    jcr:createdBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:lastModified="{Date}2025-09-08T14:55:02.007Z"
+                    jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="markettingotpInDefaultvalue"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                    dataRef="$.Registration.Campaign.Campaigns[0].ResponseId"
+                    default="BB13D128-45DB-4A13-8C40-6FF3F0EF401C"
+                    enabled="{Boolean}true"
+                    fieldType="text-input"
+                    hideTitle="false"
+                    name="tbResponseId1"
+                    readOnly="{Boolean}false"
+                    textIsRich="[true,true,true]"
+                    unboundFormElement="{Boolean}false"
+                    visible="{Boolean}false">
+                    <fd:rules
+                        fd:calc="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;CALC_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;VALUE_FIELD&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.checkboxCampaignQuestion1Panel.tbResponseId1&quot;\,&quot;type&quot;:&quot;STRING&quot;\,&quot;name&quot;:&quot;tbResponseId1&quot;}}\,{&quot;nodeName&quot;:&quot;to&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;STRING_LITERAL&quot;\,&quot;value&quot;:&quot;7A8F9363-FF0F-4A44-999B-32B2EE7AD59A&quot;}}\,{&quot;nodeName&quot;:&quot;When&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITIONORALWAYS&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPARISON_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.checkboxCampaignQuestion1Panel.marketingOptinCheckbox&quot;\,&quot;displayName&quot;:&quot;&lt;p>I consent to the collection\, use\, and disclosure of my health-related personal data to&amp;nbsp;receive communications from AbbVie regarding its products\, programs\, services\, clinical&amp;nbsp;trials\, research opportunities and for online targeted advertising\, as further described in the&amp;nbsp;“&lt;a href=\\&quot;https://abbv.ie/PrivacyUseData\\&quot; title=\\&quot;How we may use Personal Data\\&quot;>How we may use Personal Data&lt;/a>\,” “&lt;a href=\\&quot;https://abbv.ie/PrivacyDiscloseData\\&quot; title=\\&quot;How we disclose Personal Data\\&quot;>How we disclose Personal Data&lt;/a>\,” and “&lt;a href=\\&quot;https://abbv.ie/PrivacyTrackingCollection\\&quot; title=\\&quot;How we disclose Personal Data\\&quot;>Cookies and similar tracking and data collection technologies&lt;/a>” sections of our&amp;nbsp;&lt;a href=\\&quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html\\&quot; title=\\&quot;Privacy Notice\\&quot;>Privacy Notice&lt;/a>. My consent is&amp;nbsp;required to process sensitive personal data under certain privacy laws\, and I have the right to&amp;nbsp;withdraw my consent by visiting “&lt;a href=\\&quot;https://abbviemetadata.my.site.com/AbbvieDSRM\\&quot; title=\\&quot;Your Privacy Choices\\&quot;>Your Privacy Choices&lt;/a>” on AbbVie’s website.&lt;/p>&quot;\,&quot;type&quot;:&quot;STRING&quot;\,&quot;displayPath&quot;:&quot;FORM/Checkbox Campaign Question Panel/&lt;p>I consent to the collection\, use\, and disclosure of my health-related personal data to&amp;nbsp;receive communications from AbbVie regarding its products\, programs\, services\, clinical&amp;nbsp;trials\, research opportunities and for online targeted advertising\, as further described in the&amp;nbsp;“&lt;a href=\\&quot;https://abbv.ie/PrivacyUseData\\&quot; title=\\&quot;How we may use Personal Data\\&quot;>How we may use Personal Data&lt;/a>\,” “&lt;a href=\\&quot;https://abbv.ie/PrivacyDiscloseData\\&quot; title=\\&quot;How we disclose Personal Data\\&quot;>How we disclose Personal Data&lt;/a>\,” and “&lt;a href=\\&quot;https://abbv.ie/PrivacyTrackingCollection\\&quot; title=\\&quot;How we disclose Personal Data\\&quot;>Cookies and similar tracking and data collection technologies&lt;/a>” sections of our&amp;nbsp;&lt;a href=\\&quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html\\&quot; title=\\&quot;Privacy Notice\\&quot;>Privacy Notice&lt;/a>. My consent is&amp;nbsp;required to process sensitive personal data under certain privacy laws\, and I have the right to&amp;nbsp;withdraw my consent by visiting “&lt;a href=\\&quot;https://abbviemetadata.my.site.com/AbbvieDSRM\\&quot; title=\\&quot;Your Privacy Choices\\&quot;>Your Privacy Choices&lt;/a>” on AbbVie’s website.&lt;/p>/&quot;\,&quot;name&quot;:&quot;marketingOptinCheckbox&quot;\,&quot;parent&quot;:&quot;$form.checkboxCampaignQuestion1Panel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}}\,{&quot;nodeName&quot;:&quot;OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;IS_NOT_EMPTY&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:null}}]}}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;if(!(!(marketingOptinCheckbox.$value))\,'7A8F9363-FF0F-4A44-999B-32B2EE7AD59A'\,$field)&quot;\,&quot;eventName&quot;:&quot;Calculate&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                        jcr:primaryType="nt:unstructured"
+                        validationStatus="valid"
+                        value="if(!(!(marketingOptinCheckbox.$value)),'7A8F9363-FF0F-4A44-999B-32B2EE7AD59A',$field)"/>
+                    <fd:events jcr:primaryType="nt:unstructured"/>
+                </textinput>
+                <textinput_responseText_1
+                    jcr:lastModified="{Date}2025-09-26T09:47:41.648Z"
+                    jcr:lastModifiedBy="manuel.vara@cognizant.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Cb Response Text 1"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                    dataRef="$.Registration.Campaign.Campaigns[0].ResponseText"
+                    enabled="{Boolean}true"
+                    fieldType="text-input"
+                    hideTitle="false"
+                    name="cbResponseText1"
+                    readOnly="{Boolean}false"
+                    textIsRich="[true,true,true]"
+                    unboundFormElement="{Boolean}false"
+                    visible="{Boolean}false"/>
+            </checkboxcampaignques>
+            <privacypanel_copy_co
+                jcr:created="{Date}2025-06-17T12:38:25.272Z"
+                jcr:createdBy="sureshbabu.adiandhra@abbvie.com"
+                jcr:lastModified="{Date}2025-06-17T12:41:10.295Z"
+                jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Privacy Panel"
+                sling:resourceType="abbviecloudforms/components/adaptiveForm/privacyPanel"
+                enabled="{Boolean}true"
+                fieldType="panel"
+                hideTitle="true"
+                name="privacypanel"
+                readOnly="{Boolean}false"
+                repeatable="false"
+                textIsRich="[true,true,true]"
+                visible="{Boolean}true"
+                wrapData="{Boolean}false">
+                <text_882284650
+                    jcr:created="{Date}2025-05-22T10:26:48.369+02:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2025-09-02T11:15:26.986Z"
+                    jcr:lastModifiedBy="niharika.samadam@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Text"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/text"
+                    fieldType="plain-text"
+                    name="privacyText1"
+                    textIsRich="true"
+                    unboundFormElement="{Boolean}false"
+                    value="&lt;p>​AbbVie may collect your personal data through your online and offline interactions with us, including your contact data, demographic, and health-related data...&lt;/p>&#xd;&#xa;"
+                    visible="{Boolean}true"/>
+                <button
+                    jcr:created="{Date}2025-05-22T10:31:14.604+02:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2025-05-22T10:31:59.279+02:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="+ Expand for more information"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/button"
+                    cssClass="forms-expand abbv-analytics-form-interaction link-button"
+                    enabled="{Boolean}true"
+                    fieldType="button"
+                    name="moreInformationButton"
+                    textIsRich="[true,true,true]"
+                    unboundFormElement="{Boolean}false"
+                    visible="{Boolean}true">
+                    <fd:rules
+                        fd:click="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.privacypanel.moreInformationButton&quot;\,&quot;type&quot;:&quot;BUTTON&quot;\,&quot;name&quot;:&quot;moreInformationButton&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is clicked&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;SHOW_STATEMENT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.privacypanel.privacyText2&quot;\,&quot;displayName&quot;:&quot;privacyText2&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;displayPath&quot;:&quot;FORM/Privacy Panel/privacyText2/&quot;\,&quot;name&quot;:&quot;privacyText2&quot;\,&quot;parent&quot;:&quot;$form.privacypanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}]}}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;HIDE_STATEMENT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.privacypanel.moreInformationButton&quot;\,&quot;displayName&quot;:&quot;+ Expand for more information&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;displayPath&quot;:&quot;FORM/Privacy Panel/+ Expand for more information/&quot;\,&quot;name&quot;:&quot;moreInformationButton&quot;\,&quot;parent&quot;:&quot;$form.privacypanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:[&quot;dispatchEvent(privacyText2\, 'custom:setProperty'\, {visible : true()})&quot;\,&quot;{visible : false()}&quot;]\,&quot;eventName&quot;:&quot;Click&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;},{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.privacypanel.moreInformationButton&quot;\,&quot;type&quot;:&quot;BUTTON&quot;\,&quot;name&quot;:&quot;moreInformationButton&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is clicked&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;triggerAnalyticsEventOnButton&quot;\,&quot;displayName&quot;:&quot;triggerAnalyticsEventOnButton&quot;\,&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|ARRAY|OBJECT&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[{&quot;type&quot;:&quot;OBJECT|AFCOMPONENT&quot;\,&quot;name&quot;:&quot;button&quot;\,&quot;description&quot;:&quot;button&quot;\,&quot;isMandatory&quot;:true}]\,&quot;impl&quot;:&quot;$0($1)&quot;}\,&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.privacypanel.moreInformationButton&quot;\,&quot;displayName&quot;:&quot;+ Expand for more information&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;displayPath&quot;:&quot;FORM/Privacy Panel/+ Expand for more information/&quot;\,&quot;name&quot;:&quot;moreInformationButton&quot;\,&quot;parent&quot;:&quot;$form.privacypanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}}]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:[&quot;triggerAnalyticsEventOnButton($field)&quot;]\,&quot;eventName&quot;:&quot;Click&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                        jcr:primaryType="nt:unstructured"
+                        validationStatus="valid"/>
+                    <fd:events
+                        jcr:primaryType="nt:unstructured"
+                        click="[dispatchEvent(privacyText2\, 'custom:setProperty'\, {visible : true()}),{visible : false()},triggerAnalyticsEventOnButton($field)]"/>
+                </button>
+                <text_1237476342
+                    jcr:created="{Date}2025-05-22T10:32:57.964+02:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2025-09-09T05:45:47.979Z"
+                    jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Text"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/text"
+                    cssClass="abbv-forms-expanded-content"
+                    fieldType="plain-text"
+                    name="privacyText2"
+                    textIsRich="true"
+                    unboundFormElement="{Boolean}false"
+                    value="&lt;p>...We may also collect your online usage data automatically through cookies and similar technologies. We use this information for several purposes, such as to provide you with, administer, and improve our programs, services and products, customize your experiences, and for research and analytics. We retain your personal data for as long as necessary to fulfill these purposes or to comply with our record retention obligations. We do not sell your personal data, but may use and disclose your personal data with marketing and advertising partners to deliver you ads based on your interests inferred from your activity across other unaffiliated sites and services (“online targeted advertising”) and for website analytics. To opt out of the use or disclosure of your personal data for online targeted advertising or for website analytics, go to&amp;nbsp;&lt;a href=&quot;https://abbviemetadata.my.site.com/AbbvieDSRM&quot; title=&quot;Your Privacy Choices&quot; target=&quot;_blank&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbviemetadata.my.site.com/AbbvieDSRM&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1756281524161&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>Your Privacy Choices&lt;/a>&amp;nbsp;on our website. For more information on the personal data categories we collect, the purposes for their collection, disclosures to third parties, and data retention, visit our&amp;nbsp;&lt;a href=&quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html&quot; title=&quot;Privacy Notice&quot; target=&quot;_blank&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1756281524161&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>Privacy Notice&lt;/a>.&lt;/p>&#xd;&#xa;"
+                    visible="{Boolean}false"/>
+                <button_637912338
+                    jcr:created="{Date}2025-05-22T10:34:13.061+02:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2025-05-22T10:35:21.369+02:00"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="- Less information"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/button"
+                    cssClass="forms-collapse abbv-analytics-form-interaction link-button"
+                    enabled="{Boolean}false"
+                    fieldType="button"
+                    name="lessInformationButton"
+                    textIsRich="[true,true,true]"
+                    unboundFormElement="{Boolean}false"
+                    visible="{Boolean}false">
+                    <fd:rules
+                        fd:click="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.privacypanel.lessInformationButton&quot;\,&quot;type&quot;:&quot;BUTTON&quot;\,&quot;name&quot;:&quot;lessInformationButton&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is clicked&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;triggerAnalyticsEventOnButton&quot;\,&quot;displayName&quot;:&quot;triggerAnalyticsEventOnButton&quot;\,&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|ARRAY|OBJECT&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[{&quot;type&quot;:&quot;OBJECT|AFCOMPONENT&quot;\,&quot;name&quot;:&quot;button&quot;\,&quot;description&quot;:&quot;button&quot;\,&quot;isMandatory&quot;:true}]\,&quot;impl&quot;:&quot;$0($1)&quot;}\,&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.privacypanel.lessInformationButton&quot;\,&quot;displayName&quot;:&quot;- Less information&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;displayPath&quot;:&quot;FORM/Privacy Panel/- Less information/&quot;\,&quot;name&quot;:&quot;lessInformationButton&quot;\,&quot;parent&quot;:&quot;$form.privacypanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}}]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:[&quot;triggerAnalyticsEventOnButton($field)&quot;]\,&quot;eventName&quot;:&quot;Click&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                        jcr:primaryType="nt:unstructured"
+                        validationStatus="valid"/>
+                    <fd:events
+                        jcr:primaryType="nt:unstructured"
+                        click="[triggerAnalyticsEventOnButton($field)]"/>
+                </button_637912338>
+                <text_974846749
+                    jcr:created="{Date}2025-05-22T10:35:32.998+02:00"
+                    jcr:createdBy="admin"
+                    jcr:lastModified="{Date}2025-09-09T04:50:46.526Z"
+                    jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Text"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/text"
+                    fieldType="plain-text"
+                    name="text_9748467491747902933022"
+                    textIsRich="true"
+                    value="&lt;p>Through my submission of the Coupon Enrollment Form, I consent to the collection, use, and disclosure of my personal health data, as described in the Privacy Notice above and in AbbVie’s Privacy Notice in the&amp;nbsp;“&lt;a href=&quot;https://abbv.ie/PrivacyDiscloseData&quot; title=&quot;How We May Disclose Personal Data&quot; target=&quot;_blank&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;How We May Disclose Personal Data&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;How We May Disclose Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbv.ie/PrivacyDiscloseData&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1756281563658&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;How We May Disclose Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>How We May Disclose Personal Data&lt;/a>” section. My consent is required to process sensitive personal data under certain privacy laws, and I have the right to withdraw my consent by visiting “&lt;a href=&quot;https://abbviemetadata.my.site.com/AbbvieDSRM&quot; title=&quot;Your Privacy Choices&quot; target=&quot;_blank&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbviemetadata.my.site.com/AbbvieDSRM&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1756281563658&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>Your Privacy Choices&lt;/a>” on AbbVie’s website.&lt;/p>&#xd;&#xa;"/>
+                <text_1493277258_copy
+                    jcr:created="{Date}2025-08-29T06:52:32.945Z"
+                    jcr:createdBy="sureshbabu.adiandhra@abbvie.com"
+                    jcr:lastModified="{Date}2025-09-26T09:48:14.169Z"
+                    jcr:lastModifiedBy="manuel.vara@cognizant.com"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Text"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/text"
+                    fieldType="plain-text"
+                    name="text_14932772581756450353166"
+                    textIsRich="true"
+                    value="&lt;p>&lt;a href=&quot;https://policies.google.com/privacy?hl=en&quot; target=&quot;_blank&quot;>&lt;img class=&quot;custom-recaptcha-logo&quot; src=&quot;/abbviecloud/content/dam/abbviecloudforms/recaptcha-v3-logo.png&quot; alt=&quot;Recaptcha Logo&quot;>&lt;/a>&lt;/p>&#xd;&#xa;"/>
+            </privacypanel_copy_co>
+            <panelcontainer_27819
+                jcr:lastModified="{Date}2025-07-01T05:47:16.396Z"
+                jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Google Captcha Panel"
+                sling:resourceType="abbviecloudforms/components/adaptiveForm/panelcontainer"
+                enabled="{Boolean}true"
+                fieldType="panel"
+                hideTitle="true"
+                name="googleCaptchaPanel"
+                readOnly="{Boolean}false"
+                repeatable="false"
+                textIsRich="[true,true,true]"
+                visible="{Boolean}false"
+                wrapData="{Boolean}false">
+                <recaptcha
+                    jcr:lastModified="Mon May 26 2025 11:54:18 GMT+0000"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="CAPTCHA"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/recaptcha"
+                    enabled="{Boolean}true"
+                    fieldType="captcha"
+                    hideTitle="false"
+                    name="recaptcha1748260450655"
+                    rcCloudServicePath="enterprise-recaptcha"
+                    readOnly="{Boolean}false"
+                    recaptchaSize="normal"
+                    required="{Boolean}true"
+                    textIsRich="true"
+                    unboundFormElement="{Boolean}false"
+                    visible="{Boolean}true"/>
+            </panelcontainer_27819>
+            <submit
+                jcr:lastModified="{Date}2025-07-29T11:48:17.690Z"
+                jcr:lastModifiedBy="tejasatyasaireddy.karri@abbvie.com"
+                jcr:primaryType="nt:unstructured"
+                jcr:title="GET COUPON"
+                sling:resourceType="abbviecloudforms/components/adaptiveForm/actions/submit"
+                buttonType="submit"
+                cssClass="getcoupon"
+                dorExclusion="true"
+                enabled="{Boolean}true"
+                fieldType="button"
+                name="submitButton"
+                textIsRich="[true,true,true]"
+                unboundFormElement="{Boolean}false"
+                visible="{Boolean}true">
+                <fd:rules
+                    fd:click="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.submitButton&quot;\,&quot;type&quot;:&quot;BUTTON&quot;\,&quot;name&quot;:&quot;submitButton&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is clicked&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;onSubmit&quot;\,&quot;displayName&quot;:&quot;onSubmit&quot;\,&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|ARRAY|OBJECT&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[]\,&quot;impl&quot;:&quot;$0()&quot;}\,&quot;params&quot;:[]}}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;SAVE_FORM&quot;\,&quot;items&quot;:[]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:[&quot;onSubmit()&quot;\,&quot;saveForm(externalize('/adobe/forms/af/save/L2NvbnRlbnQvZm9ybXMvYWYvYWRtcC9sYXN0YWNhZnQvbGFzdGFjYWZ0LUNvdXBvbg=='))&quot;]\,&quot;eventName&quot;:&quot;Click&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;\,&quot;communicationComposerRuleType&quot;:&quot;server&quot;\,&quot;communicationComposerRuleLanguageType&quot;:&quot;javascript&quot;},{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.submitButton&quot;\,&quot;type&quot;:&quot;BUTTON&quot;\,&quot;name&quot;:&quot;submitButton&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is clicked&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;validateAllDsaRegCheckbox&quot;\,&quot;displayName&quot;:&quot;validateAllDsaRegCheckbox&quot;\,&quot;type&quot;:&quot;BOOLEAN&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[{&quot;type&quot;:&quot;STRING&quot;\,&quot;name&quot;:&quot;errMsg&quot;\,&quot;description&quot;:&quot;errMsg&quot;\,&quot;isMandatory&quot;:true}]\,&quot;impl&quot;:&quot;$0($1)&quot;}\,&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;STRING_LITERAL&quot;\,&quot;value&quot;:&quot;Please make a selection.&quot;}}]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:[&quot;validateAllDsaRegCheckbox('Please make a selection.')&quot;]\,&quot;eventName&quot;:&quot;Click&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;\,&quot;communicationComposerRuleType&quot;:&quot;server&quot;\,&quot;communicationComposerRuleLanguageType&quot;:&quot;javascript&quot;}]"
+                    jcr:primaryType="nt:unstructured"
+                    validationStatus="valid"/>
+                <fd:events
+                    jcr:primaryType="nt:unstructured"
+                    click="[onSubmit(),saveForm(externalize('/adobe/forms/af/save/L2NvbnRlbnQvZm9ybXMvYWYvYWRtcC9sYXN0YWNhZnQvbGFzdGFjYWZ0LUNvdXBvbg==')),validateAllDsaRegCheckbox('Please make a selection.')]"/>
+            </submit>
+            <panelcontainer
+                jcr:lastModified="Mon May 26 2025 12:24:45 GMT+0000"
+                jcr:lastModifiedBy="admin"
+                jcr:primaryType="nt:unstructured"
+                jcr:title="Metadata"
+                sling:resourceType="abbviecloudforms/components/adaptiveForm/panelcontainer"
+                cssClass="metadata"
+                enabled="{Boolean}true"
+                fieldType="panel"
+                hideTitle="false"
+                name="metadataPanel"
+                readOnly="{Boolean}false"
+                repeatable="false"
+                textIsRich="[true,true,true]"
+                visible="{Boolean}false"
+                wrapData="{Boolean}false">
+                <panelcontainer
+                    jcr:lastModified="Mon May 19 2025 17:59:03 GMT+0000"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Form"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/panelcontainer"
+                    enabled="{Boolean}true"
+                    fieldType="panel"
+                    hideTitle="false"
+                    name="formMetadataPanel"
+                    readOnly="{Boolean}false"
+                    repeatable="false"
+                    textIsRich="[true,true,true]"
+                    visible="{Boolean}true"
+                    wrapData="{Boolean}false">
+                    <textinput_1897963430
+                        jcr:lastModified="{Date}2025-07-07T18:39:22.396Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Campaign Master Id"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        dataRef="$.Registration.Campaign.CampaignMasterId"
+                        default="0A382876-0F2D-41E5-BED5-96A1DB482D90"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        name="campaignMasterId"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}false"/>
+                </panelcontainer>
+                <panelcontainer_1896243840
+                    jcr:lastModified="Thu May 22 2025 08:13:58 GMT+0000"
+                    jcr:lastModifiedBy="admin"
+                    jcr:primaryType="nt:unstructured"
+                    jcr:title="Analytics"
+                    sling:resourceType="abbviecloudforms/components/adaptiveForm/panelcontainer"
+                    enabled="{Boolean}true"
+                    fieldType="panel"
+                    hideTitle="false"
+                    name="analyticsMetadataPanel"
+                    readOnly="{Boolean}false"
+                    repeatable="false"
+                    textIsRich="[true,true,true]"
+                    visible="{Boolean}true"
+                    wrapData="{Boolean}false">
+                    <text
+                        jcr:lastModified="Tue May 20 2025 08:13:50 GMT+0000"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Text"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/text"
+                        fieldType="plain-text"
+                        name="text1747728815235"
+                        textIsRich="true"
+                        value="&lt;p>Please provide appropriate value in each field's default value property as per Analytics Tech Specs&lt;/p>"/>
+                    <textinput
+                        jcr:lastModified="{Date}2025-07-07T18:41:00.167Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Form Name:"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        default="Signup Lastacaft Coupon"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        name="analyticsFormName"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}true">
+                        <cq:responsive jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="6"/>
+                        </cq:responsive>
+                    </textinput>
+                    <textinput_11799525
+                        jcr:lastModified="{Date}2025-07-07T18:41:24.171Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Form Category:"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        default="Services"
+                        description="&lt;p>Account Management, Contact, Interactions, Quiz, Registration, Services&lt;/p>&#xd;&#xa;"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        name="analyticsCategory"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}true">
+                        <cq:responsive jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                offset="0"
+                                width="6"/>
+                        </cq:responsive>
+                    </textinput_11799525>
+                    <analyticsSubCategory
+                        jcr:lastModified="{Date}2025-07-07T18:41:51.063Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Form Sub-Category:"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        default="Benefit Enrollments"
+                        description="&lt;p>Password Resets, Login, Profile, Representative, Contact Us, Polls, Social Share, Doctor Discussion Guide, Dosing Guide, Symptom Checker, Knowledge Assessment, Event, More Info, Sign Up, Saving Card, Benefit Verification, Benefit Enrollments, Medical Exception, Injection Form, Share a Story&lt;/p>&#xd;&#xa;"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        name="analyticsSubCategory"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}true">
+                        <cq:responsive jcr:primaryType="nt:unstructured">
+                            <default
+                                jcr:primaryType="nt:unstructured"
+                                offset="6"
+                                width="6"/>
+                        </cq:responsive>
+                    </analyticsSubCategory>
+                    <textinput_1278529350
+                        jcr:lastModified="{Date}2025-07-07T18:42:15.958Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Form MVA Name:"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        default="Signup Lastacaft Coupon"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        name="analyticsMVAName"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}true"/>
+                    <formmvatype
+                        jcr:lastModified="{Date}2025-07-07T18:42:34.188Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Form MVA Type:"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        default="form"
+                        description="&lt;p>Download, Form, Link, Share, Tool, Video&lt;/p>&#xd;&#xa;"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        name="analyticsMVAType"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}true"/>
+                    <textinput_1525841843
+                        jcr:lastModified="{Date}2025-07-07T18:43:01.219Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Form MVA Tier:"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        default="Primary"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        name="analyticsMVATier"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}true"/>
+                    <textinput_2079569484
+                        jcr:lastModified="{Date}2025-07-07T18:43:14.285Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Form MVA Category:"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        default="Form|Savings Card"
+                        description="&lt;p>Savings Card, Insurance, Symptom Journal, Test Score Tracker, Condition Information, Doctor Discussion Guide, Dosing Information, Enrollment Form, Flashcard, Medical Exception, Patient Counseling Guide, Savings Card, Symptom Journal, Doctor Discussion Guide, Doctor Search, Dosage Calculator, Enroll,&amp;nbsp;Med Reminders, Quick Poll, Resource Request, Symptom Quiz, UGC Submission, Contact Rep, Savings Card, Social Share, App Store, More Info, Patient Resources, Share Information, Share Results, Submit a Story, Assessment Tool, Benefits Verification, Carousel, Initiation, Myth versus Fact, Workaround Quiz, Formulary Tool, Image Expand, Medical Exception, Q And A, Slider, Administration Instructions, Condition Information, Insurance, Inventory, Mechanism of Action, Patient Story, Product Overview, Program Overview, Injection Training, Other&lt;/p>&#xd;&#xa;"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        name="analyticsMVACategory"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}true"/>
+                    <textinput_853601180
+                        jcr:lastModified="{Date}2025-07-07T18:55:38.952Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Form PII Field Names for Masking:"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        default="firstNameTextbox,lastNameTextbox,emailAddressTextbox,zipcodeTextBox"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        name="analyticsPIIFieldNamesForMasking"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}true"/>
+                    <textinput_1095335212
+                        jcr:lastModified="{Date}2025-09-08T14:57:29.346Z"
+                        jcr:lastModifiedBy="sureshbabu.adiandhra@abbvie.com"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Form Analytics Payload:"
+                        sling:resourceType="abbviecloudforms/components/adaptiveForm/textinput"
+                        default="\{     &quot;fieldseparator&quot;: &quot;|&quot;,     &quot;valueseparator&quot;: &quot;+&quot;,     &quot;formfields&quot;: [         {             &quot;formelementname&quot;: &quot;firstNameTextbox&quot;,             &quot;formelementcss&quot;: &quot;&quot;,             &quot;payloadfieldname&quot;: &quot;First Name&quot;,             &quot;payloadfieldvalue&quot;: &quot;&quot;,             &quot;type&quot;: &quot;input&quot;         },         {             &quot;formelementname&quot;: &quot;lastNameTextbox&quot;,             &quot;formelementcss&quot;: &quot;&quot;,             &quot;payloadfieldname&quot;: &quot;Last Name&quot;,             &quot;payloadfieldvalue&quot;: &quot;&quot;,             &quot;type&quot;: &quot;input&quot;         },         {             &quot;formelementname&quot;: &quot;emailAddressTextbox&quot;,             &quot;formelementcss&quot;: &quot;&quot;,             &quot;payloadfieldname&quot;: &quot;Email Address&quot;,             &quot;payloadfieldvalue&quot;: &quot;&quot;,             &quot;type&quot;: &quot;input&quot;         },         {             &quot;formelementname&quot;: &quot;zipcodeTextBox&quot;,             &quot;formelementcss&quot;: &quot;&quot;,             &quot;payloadfieldname&quot;: &quot;ZIP Code&quot;,             &quot;payloadfieldvalue&quot;: &quot;&quot;,             &quot;type&quot;: &quot;input&quot;         },         {             &quot;formelementname&quot;: &quot;marketingOptinCheckbox&quot;,             &quot;formelementcss&quot;: &quot;&quot;,             &quot;payloadfieldname&quot;: &quot;Marketing Opt-in&quot;,             &quot;payloadfieldvalue&quot;: &quot;&quot;,             &quot;formValue&quot;: &quot;text&quot;,             &quot;type&quot;: &quot;checkbox&quot;,             &quot;analyticsDefaultValue&quot;: &quot;true&quot;         }     ] }"
+                        enabled="{Boolean}true"
+                        fieldType="text-input"
+                        hideTitle="false"
+                        multiLine="true"
+                        name="analyticspayloadhiddenfield"
+                        readOnly="{Boolean}false"
+                        textIsRich="[true,true,true]"
+                        unboundFormElement="{Boolean}false"
+                        visible="{Boolean}true"/>
+                </panelcontainer_1896243840>
+            </panelcontainer>
+            <fd:rules
+                fd:saveError="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form&quot;\,&quot;type&quot;:&quot;FORM&quot;\,&quot;name&quot;:&quot;FORM&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;fails to save&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;SET_PROPERTY&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;MEMBER_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;PROPERTY_LIST&quot;\,&quot;value&quot;:&quot;visible&quot;}\,{&quot;nodeName&quot;:&quot;of&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.metadataPanel.analyticsMetadataPanel.analyticsFormName&quot;\,&quot;displayName&quot;:&quot;Form Name:&quot;\,&quot;type&quot;:&quot;AFCOMPONENT|FIELD|TEXT FIELD&quot;\,&quot;displayPath&quot;:&quot;FORM/Metadata/Analytics/Form Name:/&quot;\,&quot;name&quot;:&quot;analyticsFormName&quot;\,&quot;parent&quot;:&quot;$form.metadataPanel.analyticsMetadataPanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}]}\,{&quot;nodeName&quot;:&quot;to&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;EXTENDED_EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;BOOLEAN_LITERAL&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;False&quot;\,&quot;value&quot;:null}}}]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:[&quot;dispatchEvent(metadataPanel.analyticsMetadataPanel.analyticsFormName\, 'custom:setProperty'\, {visible : false()})&quot;]\,&quot;eventName&quot;:&quot;Error while saving the form&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                fd:saveSuccess="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form&quot;\,&quot;type&quot;:&quot;FORM&quot;\,&quot;name&quot;:&quot;FORM&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is saved successfully&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;SET_PROPERTY&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;MEMBER_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;PROPERTY_LIST&quot;\,&quot;value&quot;:&quot;visible&quot;}\,{&quot;nodeName&quot;:&quot;of&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form.metadataPanel.analyticsMetadataPanel.analyticsFormName&quot;\,&quot;displayName&quot;:&quot;Form Name:&quot;\,&quot;type&quot;:&quot;AFCOMPONENT|FIELD|TEXT FIELD&quot;\,&quot;displayPath&quot;:&quot;FORM/Metadata/Analytics/Form Name:/&quot;\,&quot;name&quot;:&quot;analyticsFormName&quot;\,&quot;parent&quot;:&quot;$form.metadataPanel.analyticsMetadataPanel&quot;\,&quot;metadata&quot;:{&quot;isAncestorRepeatable&quot;:false}}}]}\,{&quot;nodeName&quot;:&quot;to&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;EXTENDED_EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;BOOLEAN_LITERAL&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;False&quot;\,&quot;value&quot;:null}}}]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:[&quot;dispatchEvent(metadataPanel.analyticsMetadataPanel.analyticsFormName\, 'custom:setProperty'\, {visible : false()})&quot;]\,&quot;eventName&quot;:&quot;Saved successfully&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                fd:submitError="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form&quot;\,&quot;type&quot;:&quot;FORM&quot;\,&quot;name&quot;:&quot;FORM&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;submission fails&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;customSubmitErrorHandler&quot;\,&quot;displayName&quot;:&quot;customSubmitErrorHandler&quot;\,&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|ARRAY|OBJECT&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[]\,&quot;impl&quot;:&quot;$0()&quot;}\,&quot;params&quot;:[]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:[&quot;customSubmitErrorHandler()&quot;]\,&quot;eventName&quot;:&quot;Error in Submission&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                fd:submitSuccess="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;$form&quot;\,&quot;type&quot;:&quot;FORM&quot;\,&quot;name&quot;:&quot;FORM&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is submitted successfully&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;parentNodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;customSubmitSuccessHandler&quot;\,&quot;displayName&quot;:&quot;customSubmitSuccessHandler&quot;\,&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|ARRAY|OBJECT&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[]\,&quot;impl&quot;:&quot;$0()&quot;}\,&quot;params&quot;:[]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:[&quot;customSubmitSuccessHandler()&quot;]\,&quot;eventName&quot;:&quot;Successful Submission&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                jcr:primaryType="nt:unstructured"
+                validationStatus="valid"/>
+            <fd:events
+                jcr:primaryType="nt:unstructured"
+                custom_saveError="[dispatchEvent(metadataPanel.analyticsMetadataPanel.analyticsFormName\, 'custom:setProperty'\, {visible : false()})]"
+                custom_saveSuccess="[dispatchEvent(metadataPanel.analyticsMetadataPanel.analyticsFormName\, 'custom:setProperty'\, {visible : false()})]"
+                submitError="[customSubmitErrorHandler()]"
+                submitSuccess="[customSubmitSuccessHandler()]"/>
+        </guideContainer>
+    </jcr:content>
+</jcr:root>

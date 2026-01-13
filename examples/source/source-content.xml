@@ -1,0 +1,854 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root xmlns:jcr="http://www.jcp.org/jcr/1.0" xmlns:nt="http://www.jcp.org/jcr/nt/1.0" xmlns:rep="internal" xmlns:mix="http://www.jcp.org/jcr/mix/1.0" xmlns:cq="http://www.day.com/jcr/cq/1.0" xmlns:sling="http://sling.apache.org/jcr/sling/1.0" xmlns:fd="http://www.adobe.com/aemfd/fd/1.0"
+    jcr:mixinTypes="[rep:AccessControllable]"
+    jcr:primaryType="cq:Page">
+    <jcr:content
+        cq:deviceGroups="[/etc/mobile/groups/responsive]"
+        cq:lastModified="{Date}2025-04-29T14:08:38.644Z"
+        cq:lastModifiedBy="natarax1"
+        cq:lastReplicated="{Date}2024-03-14T13:37:31.233Z"
+        cq:lastReplicatedBy="kandaax4"
+        cq:lastReplicationAction="Activate"
+        cq:template="/conf/admp/settings/wcm/templates/apigee-registration-template"
+        jcr:isCheckedOut="{Boolean}true"
+        jcr:language="en"
+        jcr:mixinTypes="[mix:versionable]"
+        jcr:primaryType="cq:PageContent"
+        jcr:title="Lastacaft Coupon "
+        jcr:uuid="c641ba83-62e5-4961-9daf-d089686cf7c2"
+        sling:resourceType="fd/af/components/page2/aftemplatedpage"
+        admpPreviewWorkflowActivated="true"
+        admpPreviewWorkflowActivatedOn="{Date}2024-02-08T19:31:40.341Z">
+        <guideContainer
+            cq:conf="/conf/admp/configs"
+            fd:version="1.1"
+            jcr:lastModified="{Date}2023-11-22T13:55:42.962Z"
+            jcr:lastModifiedBy="rmx1"
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="fd/af/components/guideContainer"
+            actionType="abbvieforms/custom_submit_action/apigee_service"
+            autoSaveStrategyType="fd/fp/components/actions/autosave/timebased"
+            brandName="fm-brandname-lastacraftcom"
+            clientLibRef="abbvieforms-base-all.clientlib"
+            cssFileRef="/content/dam/lastacaft/css/lastacaft-coupon-form.css"
+            disableSwipeGesture="{Boolean}false"
+            dorType="none"
+            enableFocusOnFirstField="{Boolean}true"
+            enableLayoutLayer="false"
+            enableServerValidation="true"
+            formaction="Registration"
+            guideCss="guideContainer"
+            guideNodeClass="guideContainerNode"
+            name="guide1"
+            schemaType="xmlschema"
+            textIsRich="true"
+            thankYouMessage="Thank you for submitting the form."
+            thankYouOption="page"
+            thankYouPageType="thankyoupageurl"
+            thankyoupageurl="/content/common-elements/en-us/formstesting/lastacaft/lastacaft-coupon/thankyou"
+            themeRef="/content/dam/formsanddocuments-themes/admp/admp-forms-base-theme"
+            useExistingAF="false"
+            version="V1"
+            xsdRef="/content/dam/formsanddocuments/admp/apigee-xmlschema/ApigeeRegistration.xsd"
+            xsdRootElement="Registration">
+            <layout
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="fd/af/layouts/defaultGuideLayout"
+                mobileLayout="fd/af/layouts/mobile/step"
+                toolbarPosition="Bottom"/>
+            <guidetextdraw_162463
+                jcr:created="{Date}2019-03-18T13:11:48.848+05:30"
+                jcr:createdBy="admin"
+                jcr:lastModified="{Date}2019-08-13T16:05:19.825-04:00"
+                jcr:lastModifiedBy="bermudezm"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="fd/af/components/guidetextdraw"
+                _value="&lt;p>Not ready to order additional resources?&lt;/p>&#xd;&#xa;"
+                css="margin-top-20 label-light"
+                guideNodeClass="guideTextDraw"
+                name="itkOrderAdditionalResourcesText"
+                text="The text will appear here"
+                textIsRich="true"/>
+            <rootPanel
+                jcr:lastModified="{Date}2022-02-25T11:24:09.691Z"
+                jcr:lastModifiedBy="sanordx"
+                jcr:primaryType="nt:unstructured"
+                sling:resourceType="fd/af/components/rootPanel"
+                css="lastacaft-coupon lastacaft-coupon-cstm-form"
+                guideNodeClass="rootPanelNode"
+                name="guideRootPanel"
+                panelSetType="Navigable"
+                validateOnStepCompletion="{Boolean}false">
+                <layout
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="fd/af/layouts/gridFluidLayout"
+                    columns="1"
+                    nonNavigable="{Boolean}true"
+                    toolbarPosition="Bottom"/>
+                <items
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="fd/af/layouts/gridFluidLayout">
+                    <panel_1516047915_cop
+                        jcr:created="{Date}2022-02-10T06:23:20.903Z"
+                        jcr:createdBy="banosy"
+                        jcr:lastModified="{Date}2022-02-10T06:25:41.696Z"
+                        jcr:lastModifiedBy="banosy"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Registration Details Section"
+                        sling:resourceType="fd/af/components/panel"
+                        guideNodeClass="guidePanel"
+                        name="registrationPanel"
+                        textIsRich="true"
+                        validateOnStepCompletion="{Boolean}false">
+                        <layout
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="fd/af/layouts/gridFluidLayout2"
+                            columns="1"
+                            nonNavigable="{Boolean}true"
+                            toolbarPosition="Bottom"/>
+                        <items
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="fd/af/layouts/gridFluidLayout2">
+                            <panel_411719140_copy
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Generic Error Fragment"
+                                sling:resourceType="fd/af/components/panel"
+                                css="generic-error-codes"
+                                fragRef="/content/dam/formsanddocuments/admp/immunology/forms/fragments/generic-error-item"
+                                guideNodeClass="guidePanel"
+                                name="Generic-Error-Fragment"
+                                textIsRich="true"
+                                validateOnStepCompletion="{Boolean}false">
+                                <layout
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="fd/af/layouts/gridFluidLayout"
+                                    columns="{Long}1"
+                                    nonNavigable="{Boolean}true"
+                                    toolbarPosition="Bottom"/>
+                                <fd:rules
+                                    fd:visible="\{&quot;nodeName&quot;:&quot;ROOT&quot;,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VISIBLE_EXPRESSION&quot;,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;,&quot;value&quot;:{&quot;id&quot;:&quot;FORM.guideRootPanel.User-Info.Generic-Error-Fragment&quot;,&quot;displayName&quot;:&quot;Generic Error Fragment&quot;,&quot;type&quot;:&quot;AFCOMPONENT&quot;,&quot;displayPath&quot;:&quot;FORM/guideRootPanel/User Info/Generic Error Fragment/&quot;,&quot;name&quot;:&quot;Generic-Error-Fragment&quot;}},{&quot;nodeName&quot;:&quot;When&quot;,&quot;value&quot;:null},{&quot;nodeName&quot;:&quot;CONDITIONORALWAYS&quot;,&quot;choice&quot;:null},{&quot;nodeName&quot;:&quot;Else&quot;,&quot;value&quot;:null},{&quot;nodeName&quot;:&quot;DONOTHING_OR_SHOW&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;Show&quot;,&quot;value&quot;:null}}]}}],&quot;isValid&quot;:true,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nfalse;\\n\\n&quot;,&quot;eventName&quot;:&quot;Visibility&quot;}"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </panel_411719140_copy>
+                            <guidetextbox
+                                jcr:lastModified="{Date}2022-02-25T13:48:10.069Z"
+                                jcr:lastModifiedBy="sanordx"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="First name"
+                                sling:resourceType="fd/af/components/guidetextbox"
+                                assistPriority="custom"
+                                autofillFieldKeyword="name"
+                                bindRef="/Registration/Consumer/FirstName"
+                                css="patient--firstname ori-signup-full"
+                                guideNodeClass="guideTextBox"
+                                mandatory="true"
+                                mandatoryMessage="Please enter a valid first name"
+                                maxChars="{Long}30"
+                                minLength="1"
+                                name="YourFirstNameTextbox"
+                                textIsRich="[true,true,true]"
+                                validateExpMessage="Please enter a valid first name.">
+                                <cq:responsive jcr:primaryType="nt:unstructured">
+                                    <default
+                                        jcr:primaryType="nt:unstructured"
+                                        offset="0"
+                                        width="6"/>
+                                </cq:responsive>
+                                <fd:rules
+                                    fd:validate="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VALIDATE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.registrationPanel.YourFirstNameTextbox&quot;\,&quot;type&quot;:&quot;TEXT FIELD|FIELD|AFCOMPONENT|STRING&quot;\,&quot;name&quot;:&quot;YourFirstNameTextbox&quot;}}\,{&quot;nodeName&quot;:&quot;Using&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;Expression&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPARISON_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;baseValidateFirstName&quot;\,&quot;displayName&quot;:&quot;baseValidateFirstName&quot;\,&quot;type&quot;:&quot;BOOLEAN&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[{&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|OPTIONS&quot;\,&quot;name&quot;:&quot;fName&quot;\,&quot;description&quot;:&quot;fName&quot;}]\,&quot;impl&quot;:&quot;$0($1)&quot;}\,&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.PatientInfo.YourFirstNameTextbox&quot;\,&quot;displayName&quot;:&quot;First Name&quot;\,&quot;type&quot;:&quot;STRING&quot;\,&quot;displayPath&quot;:&quot;FORM/guideRootPanel/PatientInfo/First Name/&quot;\,&quot;name&quot;:&quot;YourFirstNameTextbox&quot;\,&quot;parent&quot;:&quot;guide.guideRootPanel.PatientInfo&quot;}}}]}}\,{&quot;nodeName&quot;:&quot;OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;IS_TRUE&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:null}}]}\,&quot;nested&quot;:false}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nbaseValidateFirstName(this.value) === true ;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Validate&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <fd:scripts
+                                    fd:validate="[{&quot;script&quot;:{&quot;content&quot;:&quot;(this.value &amp;&amp; baseValidateFirstName(this.value)) ? true : false;&quot;\,&quot;field&quot;:&quot;guide.guideRootPanel.registrationPanel.YourFirstNameTextbox&quot;\,&quot;event&quot;:&quot;Validate&quot;}\,&quot;nodeName&quot;:&quot;SCRIPTMODEL&quot;\,&quot;version&quot;:1\,&quot;enabled&quot;:false}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </guidetextbox>
+                            <guidetextbox_5099733
+                                jcr:lastModified="{Date}2022-02-25T13:48:16.908Z"
+                                jcr:lastModifiedBy="sanordx"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Last name"
+                                sling:resourceType="fd/af/components/guidetextbox"
+                                assistPriority="custom"
+                                autofillFieldKeyword="name"
+                                bindRef="/Registration/Consumer/LastName"
+                                css="patient--lastname risa-lastname ori-signup-full"
+                                enabled="{Boolean}true"
+                                guideNodeClass="guideTextBox"
+                                mandatory="true"
+                                mandatoryMessage="Please enter a valid last name"
+                                maxChars="{Long}30"
+                                minLength="1"
+                                name="YourLastNameTextbox"
+                                textIsRich="[true,true,true]"
+                                validateExpMessage="Please enter a valid last name."
+                                visible="{Boolean}true">
+                                <cq:responsive jcr:primaryType="nt:unstructured">
+                                    <default
+                                        jcr:primaryType="nt:unstructured"
+                                        behavior="none"
+                                        offset="0"
+                                        width="6"/>
+                                </cq:responsive>
+                                <fd:rules
+                                    fd:validate="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VALIDATE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.registrationPanel.YourLastNameTextbox&quot;\,&quot;type&quot;:&quot;TEXT FIELD|FIELD|AFCOMPONENT|STRING&quot;\,&quot;name&quot;:&quot;YourLastNameTextbox&quot;}}\,{&quot;nodeName&quot;:&quot;Using&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;Expression&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPARISON_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;\,&quot;functionName&quot;:{&quot;id&quot;:&quot;baseValidateLastName&quot;\,&quot;displayName&quot;:&quot;baseValidateLastName&quot;\,&quot;type&quot;:&quot;BOOLEAN&quot;\,&quot;isDuplicate&quot;:false\,&quot;displayPath&quot;:&quot;&quot;\,&quot;args&quot;:[{&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|OPTIONS&quot;\,&quot;name&quot;:&quot;lName&quot;\,&quot;description&quot;:&quot;lName&quot;}]\,&quot;impl&quot;:&quot;$0($1)&quot;}\,&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.PatientInfo.YourLastNameTextbox&quot;\,&quot;displayName&quot;:&quot;Last Name&quot;\,&quot;type&quot;:&quot;STRING&quot;\,&quot;displayPath&quot;:&quot;FORM/guideRootPanel/PatientInfo/Last Name/&quot;\,&quot;name&quot;:&quot;YourLastNameTextbox&quot;\,&quot;parent&quot;:&quot;guide.guideRootPanel.PatientInfo&quot;}}}]}}\,{&quot;nodeName&quot;:&quot;OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;IS_TRUE&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;EXPRESSION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:null}}]}\,&quot;nested&quot;:false}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nbaseValidateLastName(this.value) === true ;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Validate&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <fd:scripts
+                                    fd:validate="[{&quot;script&quot;:{&quot;content&quot;:&quot;(this.value &amp;&amp; baseValidateLastName(this.value)) ? true : false;&quot;\,&quot;field&quot;:&quot;guide.guideRootPanel.registrationPanel.YourLastNameTextbox&quot;\,&quot;event&quot;:&quot;Validate&quot;}\,&quot;nodeName&quot;:&quot;SCRIPTMODEL&quot;\,&quot;version&quot;:1\,&quot;enabled&quot;:false}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </guidetextbox_5099733>
+                            <guidetextbox_copy_co
+                                jcr:lastModified="{Date}2022-02-25T13:48:23.815Z"
+                                jcr:lastModifiedBy="sanordx"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Email address"
+                                sling:resourceType="fd/af/components/guidetextbox"
+                                assistPriority="custom"
+                                autofillFieldKeyword="name"
+                                bindRef="/Registration/Consumer/Email/EmailAddress"
+                                css="patient--signupbutton risa-signupbutton"
+                                guideNodeClass="guideTextBox"
+                                mandatory="true"
+                                mandatoryMessage="Please enter a valid email address"
+                                maxChars="{Long}70"
+                                minLength="6"
+                                name="YourEmailTextbox"
+                                textIsRich="[true,true,true]"
+                                validateExpMessage="Please enter a valid email address.">
+                                <cq:responsive jcr:primaryType="nt:unstructured">
+                                    <default
+                                        jcr:primaryType="nt:unstructured"
+                                        behavior="newline"
+                                        offset="0"
+                                        width="6"/>
+                                </cq:responsive>
+                                <fd:rules jcr:primaryType="nt:unstructured"/>
+                                <fd:scripts
+                                    fd:validate="[{&quot;script&quot;:{&quot;content&quot;:&quot;(this.value &amp;&amp; baseValidateEmail(this.value)) ? true : false;&quot;\,&quot;field&quot;:&quot;guide.guideRootPanel.registrationPanel.YourEmailTextbox&quot;\,&quot;event&quot;:&quot;Validate&quot;}\,&quot;nodeName&quot;:&quot;SCRIPTMODEL&quot;\,&quot;version&quot;:1\,&quot;enabled&quot;:true}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                            </guidetextbox_copy_co>
+                            <guidetextbox_5099733_1988441918
+                                jcr:lastModified="{Date}2022-02-28T15:15:07.364Z"
+                                jcr:lastModifiedBy="sanordx"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="ZIP code"
+                                sling:resourceType="fd/af/components/guidetextbox"
+                                assistPriority="custom"
+                                autofillFieldKeyword="name"
+                                bindRef="/Registration/Consumer/Address/Zipcode"
+                                css="patient--zipcode"
+                                displayPatternType="text{99999}"
+                                displayPictureClause="text{99999}"
+                                guideNodeClass="guideTextBox"
+                                mandatory="true"
+                                mandatoryMessage="Please enter a valid ZIP code"
+                                maxChars="{Long}5"
+                                name="ZipCodeTextbox"
+                                textIsRich="[true,true,true]"
+                                validateExpMessage="Please enter a valid 5-digit US ZIP Code."
+                                validatePictureClause="text{99999}"
+                                validatePictureClauseMessage="Please enter a valid ZIP code"
+                                validationPatternType="text{99999}">
+                                <fd:rules
+                                    fd:init="\{&quot;nodeName&quot;:&quot;ROOT&quot;,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.ZipCodeTextbox&quot;,&quot;type&quot;:&quot;STRING&quot;,&quot;name&quot;:&quot;ZipCodeTextbox&quot;}},{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is initialized&quot;,&quot;value&quot;:null}},{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;,&quot;choice&quot;:null}]},&quot;nested&quot;:false},{&quot;nodeName&quot;:&quot;Then&quot;,&quot;value&quot;:null},{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;,&quot;functionName&quot;:{&quot;id&quot;:&quot;baseRestrictZipcodeInvalidCharacters&quot;,&quot;displayName&quot;:&quot;baseRestrictZipcodeInvalidCharacters&quot;,&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|OPTIONS&quot;,&quot;isDuplicate&quot;:false,&quot;displayPath&quot;:&quot;&quot;,&quot;args&quot;:[{&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|OPTIONS&quot;,&quot;name&quot;:&quot;targetClass&quot;,&quot;description&quot;:&quot;targetClass&quot;}],&quot;impl&quot;:&quot;$0($1)&quot;},&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;STRING_LITERAL&quot;,&quot;value&quot;:&quot;patient--zipcode&quot;}}]}}]}]}}],&quot;isValid&quot;:true,&quot;enabled&quot;:true,&quot;version&quot;:1,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nbaseRestrictZipcodeInvalidCharacters(\\&quot;patient--zipcode\\&quot;);\\n\\n&quot;,&quot;eventName&quot;:&quot;Initialize&quot;,&quot;ruleType&quot;:&quot;&quot;,&quot;description&quot;:&quot;&quot;}"
+                                    fd:validate="\{&quot;nodeName&quot;:&quot;ROOT&quot;,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VALIDATE_EXPRESSION&quot;,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.ZipCodeTextbox&quot;,&quot;type&quot;:&quot;AFCOMPONENT&quot;,&quot;name&quot;:&quot;ZipCodeTextbox&quot;}},{&quot;nodeName&quot;:&quot;Using&quot;,&quot;value&quot;:null},{&quot;nodeName&quot;:&quot;Expression&quot;,&quot;value&quot;:null},{&quot;nodeName&quot;:&quot;CONDITION&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPARISON_EXPRESSION&quot;,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;FUNCTION_CALL&quot;,&quot;functionName&quot;:{&quot;id&quot;:&quot;baseValidateZipcode&quot;,&quot;displayName&quot;:&quot;baseValidateZipcode&quot;,&quot;type&quot;:&quot;BOOLEAN&quot;,&quot;isDuplicate&quot;:false,&quot;displayPath&quot;:&quot;&quot;,&quot;args&quot;:[{&quot;type&quot;:&quot;STRING|NUMBER|BOOLEAN|DATE|OPTIONS&quot;,&quot;name&quot;:&quot;zipcode&quot;,&quot;description&quot;:&quot;zipcode&quot;}],&quot;impl&quot;:&quot;$0($1)&quot;},&quot;params&quot;:[{&quot;nodeName&quot;:&quot;EXPRESSION&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.ZipCodeTextbox&quot;,&quot;displayName&quot;:&quot;ZIP Code&quot;,&quot;type&quot;:&quot;STRING&quot;,&quot;displayPath&quot;:&quot;FORM/guideRootPanel/ZIP Code/&quot;,&quot;name&quot;:&quot;ZipCodeTextbox&quot;,&quot;parent&quot;:&quot;guide.guideRootPanel&quot;}}}]}},{&quot;nodeName&quot;:&quot;OPERATOR&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;IS_TRUE&quot;,&quot;value&quot;:null}},{&quot;nodeName&quot;:&quot;EXPRESSION&quot;,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;COMPONENT&quot;,&quot;value&quot;:null}}]},&quot;nested&quot;:false}]}}],&quot;isValid&quot;:true,&quot;enabled&quot;:true,&quot;version&quot;:1,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nbaseValidateZipcode(this.value) === true ;\\n\\n&quot;,&quot;eventName&quot;:&quot;Validate&quot;,&quot;ruleType&quot;:&quot;&quot;,&quot;description&quot;:&quot;&quot;}"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <cq:responsive jcr:primaryType="nt:unstructured">
+                                    <default
+                                        jcr:primaryType="nt:unstructured"
+                                        offset="0"
+                                        width="6"/>
+                                </cq:responsive>
+                            </guidetextbox_5099733_1988441918>
+                            <guidetextdraw_168628
+                                jcr:created="{Date}2021-11-12T19:50:38.859Z"
+                                jcr:createdBy="nagesbx"
+                                jcr:lastModified="{Date}2025-04-29T14:08:38.615Z"
+                                jcr:lastModifiedBy="natarax1"
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="fd/af/components/guidetextdraw"
+                                _value="&lt;p>&amp;nbsp;Email ID is invalid&lt;/p>&#xa;"
+                                css="err--label child-YourEmailTextbox"
+                                guideNodeClass="guideTextDraw"
+                                name="err51028"
+                                textIsRich="true">
+                                <fd:rules
+                                    fd:visible="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VISIBLE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.registrationPanel.err51025&quot;\,&quot;type&quot;:&quot;STATIC TEXT|AFCOMPONENT&quot;\,&quot;name&quot;:&quot;err51025&quot;}}\,{&quot;nodeName&quot;:&quot;When&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITIONORALWAYS&quot;\,&quot;choice&quot;:null}\,{&quot;nodeName&quot;:&quot;Else&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;DONOTHING_OR_SHOW&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;Show&quot;\,&quot;value&quot;:null}}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nfalse;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Visibility&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <fd:scripts jcr:primaryType="nt:unstructured"/>
+                            </guidetextdraw_168628>
+                            <guidetextbox_1611611321
+                                jcr:created="{Date}2022-02-24T05:38:22.189Z"
+                                jcr:createdBy="banosy"
+                                jcr:lastModified="{Date}2023-11-10T06:49:05.328Z"
+                                jcr:lastModifiedBy="babusk"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Campaign Master Id"
+                                sling:resourceType="fd/af/components/guidetextbox"
+                                _value="0A382876-0F2D-41E5-BED5-96A1DB482D90"
+                                autofillFieldKeyword="name"
+                                bindRef="/Registration/Campaign/CampaignMasterId"
+                                guideNodeClass="guideTextBox"
+                                name="campaignMasterId"
+                                textIsRich="[true,true,true]">
+                                <fd:rules
+                                    fd:visible="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VISIBLE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.registrationPanel.campaignMasterId&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;name&quot;:&quot;campaignMasterId&quot;}}\,{&quot;nodeName&quot;:&quot;When&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITIONORALWAYS&quot;\,&quot;choice&quot;:null}\,{&quot;nodeName&quot;:&quot;Else&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;DONOTHING_OR_SHOW&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;Show&quot;\,&quot;value&quot;:null}}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nfalse;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Visibility&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <fd:scripts jcr:primaryType="nt:unstructured"/>
+                            </guidetextbox_1611611321>
+                            <guidetextbox_1735204422
+                                jcr:created="{Date}2022-02-24T09:26:43.852Z"
+                                jcr:createdBy="banosy"
+                                jcr:lastModified="{Date}2023-11-10T06:49:30.360Z"
+                                jcr:lastModifiedBy="babusk"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="\[Hidden] Campaign Question1 - Campaign ID"
+                                sling:resourceType="fd/af/components/guidetextbox"
+                                _value="0A382876-0F2D-41E5-BED5-96A1DB482D90"
+                                autofillFieldKeyword="name"
+                                bindRef="/Registration/Campaign/Campaigns[1]/CampaignId"
+                                guideNodeClass="guideTextBox"
+                                name="campaignQ1campaignIdTextbox"
+                                textIsRich="[true,true,true]">
+                                <fd:rules
+                                    fd:visible="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VISIBLE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.registrationPanel.campaignQ1campaignIdTextbox&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;name&quot;:&quot;campaignQ1campaignIdTextbox&quot;}}\,{&quot;nodeName&quot;:&quot;When&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITIONORALWAYS&quot;\,&quot;choice&quot;:null}\,{&quot;nodeName&quot;:&quot;Else&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;DONOTHING_OR_SHOW&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;Show&quot;\,&quot;value&quot;:null}}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nfalse;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Visibility&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <fd:scripts jcr:primaryType="nt:unstructured"/>
+                            </guidetextbox_1735204422>
+                            <guidetextbox_961405320
+                                jcr:created="{Date}2022-02-24T09:26:52.546Z"
+                                jcr:createdBy="banosy"
+                                jcr:lastModified="{Date}2023-11-10T06:50:08.694Z"
+                                jcr:lastModifiedBy="babusk"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="\[Hidden] Campaign Question 1 - Question ID"
+                                sling:resourceType="fd/af/components/guidetextbox"
+                                _value="EC20A75F-99D7-496F-AEEC-D4090E3E8980"
+                                autofillFieldKeyword="name"
+                                bindRef="/Registration/Campaign/Campaigns[1]/QuestionId"
+                                guideNodeClass="guideTextBox"
+                                name="campaignQ1QuestionIdTextbox"
+                                textIsRich="[true,true,true]">
+                                <fd:rules
+                                    fd:visible="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VISIBLE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.registrationPanel.campaignQ1QuestionIdTextbox&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;name&quot;:&quot;campaignQ1QuestionIdTextbox&quot;}}\,{&quot;nodeName&quot;:&quot;When&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITIONORALWAYS&quot;\,&quot;choice&quot;:null}\,{&quot;nodeName&quot;:&quot;Else&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;DONOTHING_OR_SHOW&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;Show&quot;\,&quot;value&quot;:null}}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nfalse;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Visibility&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <fd:scripts jcr:primaryType="nt:unstructured"/>
+                            </guidetextbox_961405320>
+                            <guidetextbox_713064569
+                                jcr:created="{Date}2022-02-24T09:27:09.309Z"
+                                jcr:createdBy="banosy"
+                                jcr:lastModified="{Date}2023-11-10T06:50:29.750Z"
+                                jcr:lastModifiedBy="babusk"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="\[Hidden] Campaign Question 1 - Quesstion Text"
+                                sling:resourceType="fd/af/components/guidetextbox"
+                                _value="CRM Opt-in"
+                                autofillFieldKeyword="name"
+                                bindRef="/Registration/Campaign/Campaigns[1]/QuestionText"
+                                guideNodeClass="guideTextBox"
+                                name="campaignQ1QuestionTextTextbox"
+                                textIsRich="[true,true,true]">
+                                <fd:rules
+                                    fd:visible="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VISIBLE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.registrationPanel.campaignQ1QuestionTextTextbox&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;name&quot;:&quot;campaignQ1QuestionTextTextbox&quot;}}\,{&quot;nodeName&quot;:&quot;When&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITIONORALWAYS&quot;\,&quot;choice&quot;:null}\,{&quot;nodeName&quot;:&quot;Else&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;DONOTHING_OR_SHOW&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;Show&quot;\,&quot;value&quot;:null}}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nfalse;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Visibility&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <fd:scripts jcr:primaryType="nt:unstructured"/>
+                            </guidetextbox_713064569>
+                            <guidecheckbox_147335
+                                jcr:lastModified="{Date}2023-11-17T14:37:47.463Z"
+                                jcr:lastModifiedBy="babusk"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Marketing Opt"
+                                sling:resourceType="fd/af/components/guidecheckbox"
+                                _value="BB13D128-45DB-4A13-8C40-6FF3F0EF401C"
+                                alignment="guideFieldHorizontalAlignment"
+                                bindRef="/Registration/Campaign/Campaigns[1]/ResponseId"
+                                enabled="{Boolean}true"
+                                guideNodeClass="guideCheckBox"
+                                hideTitle="true"
+                                name="marketingOptinCheckbox"
+                                options="[7A8F9363-FF0F-4A44-999B-32B2EE7AD59A=]"
+                                textIsRich="[true,true]"
+                                visible="{Boolean}true">
+                                <cq:responsive jcr:primaryType="nt:unstructured">
+                                    <default
+                                        jcr:primaryType="nt:unstructured"
+                                        offset="{Long}0"
+                                        width="{Long}12"/>
+                                </cq:responsive>
+                            </guidecheckbox_147335>
+                            <guidetextdraw
+                                jcr:created="{Date}2023-09-07T16:10:30.267Z"
+                                jcr:createdBy="gawropx"
+                                jcr:lastModified="{Date}2023-11-20T20:31:03.470Z"
+                                jcr:lastModifiedBy="gawropx"
+                                jcr:primaryType="nt:unstructured"
+                                sling:resourceType="fd/af/components/guidetextdraw"
+                                _value="&lt;p>I consent to the collection, use, and disclosure of my health-related personal data to&amp;nbsp;receive communications from AbbVie regarding its products, programs, services, clinical&amp;nbsp;trials, research opportunities and for online targeted advertising, as further described in the&amp;nbsp;“&lt;a rel=&quot;nofollow&quot; target=&quot;_blank&quot; href=&quot;https://abbv.ie/PrivacyUseData&quot; data-clickable-id=&quot;clickable-8&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;How we may use Personal Data&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;How we may use Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbv.ie/PrivacyUseData&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1694634013165&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;How we may use Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot; title=&quot;How we may use Personal Data&quot;>How we may use Personal Data&lt;/a>,” “&lt;a rel=&quot;nofollow&quot; target=&quot;_blank&quot; href=&quot;https://abbv.ie/PrivacyDiscloseData&quot; data-clickable-id=&quot;clickable-9&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;How we disclose Personal Data&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;How we disclose Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbv.ie/PrivacyDiscloseData&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1694634093741&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;How we disclose Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot; title=&quot;How we disclose Personal Data&quot;>How we disclose Personal Data&lt;/a>,” and “&lt;a rel=&quot;nofollow&quot; target=&quot;_blank&quot; href=&quot;https://abbv.ie/PrivacyTrackingCollection&quot; data-clickable-id=&quot;clickable-10&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Cookies and similar tracking and data collection technologies&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Cookies and similar tracking and data collection technologies&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbv.ie/PrivacyTrackingCollection&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1694634176348&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Cookies and similar tracking and data collection technologies&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot; title=&quot;Cookies and similar tracking and data collection technologies&quot;>Cookies and similar tracking and data collection technologies&lt;/a>” sections of our&amp;nbsp;&lt;a rel=&quot;nofollow&quot; target=&quot;_blank&quot; href=&quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html&quot; data-clickable-id=&quot;clickable-12&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1694634244252&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot; title=&quot;Privacy Notice&quot;>Privacy Notice&lt;/a>. My consent is&amp;nbsp;required to process sensitive personal data under certain privacy laws, and I have the right to&amp;nbsp;withdraw my consent by visiting “&lt;a rel=&quot;nofollow&quot; target=&quot;_blank&quot; href=&quot;https://abbviemetadata.my.site.com/AbbvieDSRM&quot; data-clickable-id=&quot;clickable-13&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbviemetadata.my.site.com/AbbvieDSRM&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1694634267572&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot; title=&quot;Your Privacy Choices&quot;>Your Privacy Choices&lt;/a>” on AbbVie’s website.&lt;/p>&#xa;"
+                                css="lastacaft-tnc-text secondss form-checkbox-label"
+                                guideNodeClass="guideTextDraw"
+                                name="textdraw1694103030407"
+                                textIsRich="true"/>
+                            <panel_copy_146889597
+                                jcr:created="{Date}2023-09-17T21:39:27.434Z"
+                                jcr:createdBy="nagubnx1"
+                                jcr:lastModified="{Date}2023-10-25T15:46:41.019Z"
+                                jcr:lastModifiedBy="ivan"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Privacy Text Panel"
+                                sling:resourceType="fd/af/components/panel"
+                                css="forms-expand-collapse mt-20"
+                                guideNodeClass="guidePanel"
+                                name="privacyTextPanel"
+                                textIsRich="true"
+                                validateOnStepCompletion="{Boolean}false">
+                                <layout
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="fd/af/layouts/gridFluidLayout2"
+                                    columns="1"
+                                    nonNavigable="{Boolean}true"
+                                    toolbarPosition="Bottom"/>
+                                <items
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="fd/af/layouts/gridFluidLayout2">
+                                    <guidetextdraw
+                                        jcr:created="{Date}2023-09-17T20:58:05.341Z"
+                                        jcr:createdBy="nagubnx1"
+                                        jcr:lastModified="{Date}2023-11-28T05:14:39.801Z"
+                                        jcr:lastModifiedBy="gawropx"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="fd/af/components/guidetextdraw"
+                                        _value="&lt;p>​AbbVie may collect your personal data through your online and offline interactions with us, including your contact data, demographic, and health-related data...&lt;/p>&#xa;"
+                                        guideNodeClass="guideTextDraw"
+                                        name="privacyText1"
+                                        textIsRich="true"/>
+                                    <guidebutton_copy
+                                        jcr:created="{Date}2023-08-11T12:03:59.128Z"
+                                        jcr:createdBy="six1"
+                                        jcr:lastModified="{Date}2023-10-05T20:52:54.559Z"
+                                        jcr:lastModifiedBy="luisdv1"
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="+ Expand for more information"
+                                        sling:resourceType="fd/af/components/guidebutton"
+                                        css="forms-expand abbv-analytics-form-interaction link-button"
+                                        dorExclusion="true"
+                                        guideNodeClass="guideButton"
+                                        name="moreInformationButton"
+                                        textIsRich="[true,true]"
+                                        type="Button"/>
+                                    <guidetextdraw_copy_1
+                                        jcr:created="{Date}2023-08-11T12:05:57.421Z"
+                                        jcr:createdBy="six1"
+                                        jcr:lastModified="{Date}2023-10-25T21:35:08.476Z"
+                                        jcr:lastModifiedBy="gawropx"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="fd/af/components/guidetextdraw"
+                                        _value="&lt;p>...We may also collect your online usage data automatically through cookies and similar technologies. We use this information for several purposes, such as to provide you with, administer, and improve our programs, services and products, customize your experiences, and for research and analytics. We retain your personal data for as long as necessary to fulfill these purposes or to comply with our record retention obligations. We do not sell your personal data, but may use and disclose your personal data with marketing and advertising partners to deliver you ads based on your interests inferred from your activity across other unaffiliated sites and services (“online targeted advertising”) and for website analytics. To opt out of the use or disclosure of your personal data for online targeted advertising or for website analytics, go to&amp;nbsp;&lt;a rel=&quot;nofollow&quot; target=&quot;_blank&quot; href=&quot;https://abbviemetadata.my.site.com/AbbvieDSRM&quot; data-clickable-id=&quot;clickable-29&quot; title=&quot;Your Privacy Choices&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbviemetadata.my.site.com/AbbvieDSRM&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1698257321503&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>Your Privacy Choices&lt;/a>&amp;nbsp;on our website. For more information on the personal data categories we collect, the purposes for their collection, disclosures to third parties, and data retention, visit our&amp;nbsp;&lt;a rel=&quot;nofollow&quot; target=&quot;_blank&quot; href=&quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html&quot; data-clickable-id=&quot;clickable-30&quot; title=&quot;Privacy Notice&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1698257336822&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Privacy Notice&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot;>Privacy Notice&lt;/a>.&lt;/p>&#xa;"
+                                        css="abbv-forms-expanded-content"
+                                        guideNodeClass="guideTextDraw"
+                                        name="privacyText2"
+                                        textIsRich="true"/>
+                                    <guidebutton_23977755
+                                        jcr:created="{Date}2023-08-11T12:05:06.270Z"
+                                        jcr:createdBy="six1"
+                                        jcr:lastModified="{Date}2023-10-25T17:11:00.817Z"
+                                        jcr:lastModifiedBy="gawropx"
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="- Less information"
+                                        sling:resourceType="fd/af/components/guidebutton"
+                                        css="forms-collapse abbv-analytics-form-interaction link-button"
+                                        dorExclusion="true"
+                                        enabled="{Boolean}false"
+                                        guideNodeClass="guideButton"
+                                        name="lessInformationButton"
+                                        textIsRich="[true,true]"
+                                        type="Button"
+                                        visible="{Boolean}false"/>
+                                    <guidetextdraw_copy
+                                        jcr:lastModified="{Date}2023-10-25T15:50:58.506Z"
+                                        jcr:lastModifiedBy="gawropx"
+                                        jcr:primaryType="nt:unstructured"
+                                        text="&lt;p class=&quot;m-0 font-universlt45-light font-14px text-color-gray&quot;>Through my submission of my treatment date and next treatment, I consent to the collection, use, and disclosure of my personal health data, as described in the Privacy Notice above and in AbbVie's Privacy Notice in the &amp;quot;&lt;a class=&quot;font-14px text-color-plum&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;new link&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;#&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1694984226867&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot; href=&quot;https://privacy.abbvie/privacy-policies/us-privacy-policy.html#h03&quot; target=&quot;_blank&quot; data-clickable-id=&quot;clickable-9&quot;>How We May Disclose Personal Data&lt;/a>&amp;quot; section. My consent is required to process sensitive personal data under certain privacy laws, and I have the right to withdraw my consent by visiting &amp;quot;&lt;a class=&quot;font-14px text-color-plum&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;new link&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;#&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1694984249814&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot; href=&quot;#&quot; target=&quot;_blank&quot; data-clickable-id=&quot;clickable-10&quot;>Your Privacy Choices&lt;/a>&amp;quot; on AbbVie's website.&lt;/p>&#xa;"
+                                        textIsRich="true"/>
+                                    <guidetextdraw_1536886929
+                                        jcr:created="{Date}2023-10-25T17:13:37.974Z"
+                                        jcr:createdBy="gawropx"
+                                        jcr:lastModified="{Date}2023-10-25T21:35:26.208Z"
+                                        jcr:lastModifiedBy="gawropx"
+                                        jcr:primaryType="nt:unstructured"
+                                        sling:resourceType="fd/af/components/guidetextdraw"
+                                        _value="&lt;p>Through my submission of the Coupon Enrollment Form, I consent to the collection, use, and disclosure of my personal health data, as described in the Privacy Notice above and in AbbVie’s Privacy Notice in the “&lt;a rel=&quot;nofollow&quot; target=&quot;_blank&quot; href=&quot;https://abbv.ie/PrivacyDiscloseData&quot; data-clickable-id=&quot;clickable-18&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;How we disclose Personal Data&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;How We May Disclose Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbv.ie/PrivacyDiscloseData&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1694634313228&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;How we disclose Personal Data&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot; title=&quot;How We May Disclose Personal Data&quot;>How We May Disclose Personal Data&lt;/a>” section. My consent is required to process sensitive personal data under certain privacy laws, and I have the right to withdraw my consent by visiting “&lt;a rel=&quot;nofollow&quot; target=&quot;_blank&quot; href=&quot;https://abbviemetadata.my.site.com/AbbvieDSRM&quot; data-clickable-id=&quot;clickable-19&quot; data-digitaldata=&quot;{&amp;quot;digitalData&amp;quot;:{&amp;quot;page&amp;quot;:{&amp;quot;link&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;displayTitle&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;external&amp;quot;,&amp;quot;url&amp;quot;:&amp;quot;https://abbviemetadata.my.site.com/AbbvieDSRM&amp;quot;},&amp;quot;component&amp;quot;:{&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;,&amp;quot;l10title&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;title&amp;quot;:&amp;quot;Form Privacy Policy&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;RTE&amp;quot;,&amp;quot;position&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;interaction&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;rte-1694634344837&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Your Privacy Choices&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;content&amp;quot;},&amp;quot;mva&amp;quot;:{&amp;quot;name&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;tier&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;type&amp;quot;:&amp;quot;&amp;quot;,&amp;quot;category&amp;quot;:&amp;quot;&amp;quot;}}}}&quot; title=&quot;Your Privacy Choices&quot;>Your Privacy Choices&lt;/a>” on AbbVie’s website.&lt;/p>&#xa;"
+                                        guideNodeClass="guideTextDraw"
+                                        name="textdraw_15368869291698254018071"
+                                        textIsRich="true"/>
+                                </items>
+                            </panel_copy_146889597>
+                        </items>
+                    </panel_1516047915_cop>
+                    <panel
+                        jcr:created="{Date}2022-02-28T10:58:01.091Z"
+                        jcr:createdBy="ismaisx1"
+                        jcr:lastModified="{Date}2022-02-28T11:00:03.351Z"
+                        jcr:lastModifiedBy="ismaisx1"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Google Captcha Panel"
+                        sling:resourceType="fd/af/components/panel"
+                        css="viutypro-form-captcha viutypro-form-captcha-pannel"
+                        guideNodeClass="guidePanel"
+                        name="googleCaptchaPanel"
+                        textIsRich="true"
+                        validateOnStepCompletion="{Boolean}false">
+                        <layout
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="fd/af/layouts/gridFluidLayout"
+                            columns="1"
+                            nonNavigable="{Boolean}true"
+                            toolbarPosition="Bottom"/>
+                        <items
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="fd/af/layouts/gridFluidLayout">
+                            <forms_visible_enterp
+                                jcr:created="{Date}2023-07-05T13:13:38.317Z"
+                                jcr:createdBy="banosy"
+                                jcr:lastModified="{Date}2023-07-05T13:14:12.372Z"
+                                jcr:lastModifiedBy="banosy"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Enterprise reCAPTCHA"
+                                sling:resourceType="abbvieforms/v1/components/form/forms-visible-enterprise-recaptcha"
+                                captchaService="entrecaptcha"
+                                guideNodeClass="guideCaptcha"
+                                hideTitle="true"
+                                mandatory="true"
+                                mandatoryMessage="Provide Captcha phrase to proceed."
+                                name="enterp1688562818521"
+                                rcCloudServicePath="enterprise-recaptcha"
+                                rcSitekey="6LevZtUiAAAAAHzlZ-XUtNXEyiztsdQJbX3dG5eu"
+                                rcSize="normal"
+                                rcTheme="light"
+                                rcType="image"
+                                validateExpMessage="Invalid Captcha. Try again."/>
+                        </items>
+                    </panel>
+                    <submit_copy
+                        jcr:created="{Date}2019-09-20T11:24:48.000Z"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2022-05-25T15:00:24.399Z"
+                        jcr:lastModifiedBy="ismaisx1"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="Get Coupon"
+                        sling:resourceType="fd/af/components/actions/submit"
+                        css="abbv-analytics-form-complete getcouponbtn abbv-analytics-form-interaction"
+                        dorExclusion="true"
+                        guideNodeClass="guideButton"
+                        name="submitButton"
+                        textIsRich="[true,true]"
+                        type="submit">
+                        <fd:rules
+                            fd:click="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.submitButton&quot;\,&quot;type&quot;:&quot;BUTTON|AFCOMPONENT&quot;\,&quot;name&quot;:&quot;submitButton&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is clicked&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;SUBMIT_FORM&quot;\,&quot;items&quot;:[]}}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;NAVIGATE_TO&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;URL_LITERAL&quot;\,&quot;value&quot;:&quot;/content/common-elements/en-us/formstesting/botox/botox-chronic-migraine-influencer-candidates-form/botox-chronic-migraine-influencer-candidates-thank-you&quot;}\,{&quot;nodeName&quot;:&quot;in&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;NAVIGATE_METHOD_OPTIONS&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;SAME_TAB&quot;\,&quot;items&quot;:[]}}]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:false\,&quot;version&quot;:1\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nguideBridge.submit();\\nguidelib.util.GuideUtil.navigateToURL('/content/common-elements/en-us/formstesting/botox/botox-chronic-migraine-influencer-candidates-form/botox-chronic-migraine-influencer-candidates-thank-you'\,'SAME_TAB');\\n\\n&quot;\,&quot;eventName&quot;:&quot;Click&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                            jcr:primaryType="nt:unstructured"/>
+                        <fd:scripts
+                            fd:click="[{&quot;script&quot;:{&quot;field&quot;:&quot;guide.guideRootPanel.submitButton&quot;\,&quot;event&quot;:&quot;Click&quot;\,&quot;model&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;}\,&quot;content&quot;:&quot;debugger;\\nif (analyticspayloadhiddenfield.validPayload)\\n\\t{\\n      analyticspayloadhiddenfield.getFormCompletePayload();\\n    } \\n\\telse {\\n  \\t\\tanalyticsFormSubmitEvent();\\n\\t}\\n\\n\\nwindow.guideBridge.submit({\\nvalidate: true\,\\nerror: function (guideResultObject) {\\nconsole.log('guideResultObject: ' + JSON.stringify(guideResultObject));\\n}\,\\nsuccess: function () {\\n//window.parent.location = window.guidelib.runtime.guide.jsonModel.thankyoupageurl;\\nwindow.parent.location = \\&quot;/content/dam/lastacaft/pdf/US-LAS-240001_Lastacaft.com_Coupon.pdf\\&quot;;\\n}\\n});\\n\\n&quot;}\,&quot;nodeName&quot;:&quot;SCRIPTMODEL&quot;\,&quot;version&quot;:1\,&quot;enabled&quot;:false},{&quot;script&quot;:{&quot;field&quot;:&quot;guide.guideRootPanel.submitButton&quot;\,&quot;event&quot;:&quot;Click&quot;\,&quot;model&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;}\,&quot;content&quot;:&quot;var checkboxes =\\&quot;\\&quot;;\\nbaselastacaftDsaRegistrationSubmitAction(guideRootPanel.somExpression\, 'lastacaft-coupon'\, checkboxes\, analyticspayloadhiddenfield);\\n\\nfunction baselastacaftDsaRegistrationSubmitAction(formSomExp\, formName\, checkboxGroups\, analyticsPayloadPanel) {\\n    var result = window.guideBridge.validate([]\, formSomExp);\\n    console.log(\\&quot;result\\&quot; + result);\\n    validateDsaRegCheckbox(checkboxGroups\, result\, true);\\n    if(analyticspayload.validPayload &amp;&amp; analyticsPayloadPanel){\\n        analyticspayload.resetPayload(analyticsPayloadPanel);\\n    }\\n    if (!validateGuideFieldError(formName) &amp;&amp; result) {\\n        window.guideBridge.submit({\\n            validate: false\,\\n            error: function(guideResultObject) {\\n                console.log('guideResultObject: ' + JSON.stringify(guideResultObject));\\n            }\,\\n            success: function(response) {\\n                var errorResponse = response.data &amp;&amp; JSON.parse(response.data.apiResponse);\\n                console.log('guideResultObject: ' + JSON.stringify(response));\\n                //converting errorResponse.RegistrationResponse.IsStatusSuccessful into string because of incosistent api response\\n                if (errorResponse.IsStatusSuccessful ||(errorResponse.RegistrationResponse &amp;&amp; String(errorResponse.RegistrationResponse.IsStatusSuccessful).toLowerCase() === \\&quot;true\\&quot;)) {\\n                    if (analyticspayload.validPayload) {\\n                        admp_analytics_functions.setFormStepName('submit');\\n                        analyticspayload.getFormCompletePayload();\\n                     } else {\\n                        analyticsFormSubmitEvent();\\n                     }\\n                   window.parent.location = \\&quot;/content/dam/lastacaft/pdf/US-LAS-240001_Lastacaft.com_Coupon.pdf\\&quot;;                  \\n                } else {\\n                    admp_analytics_functions.onFormSubmitError(errorResponse);\\n                    if(errorResponse.RegistrationResponse){\\n                        baseHandleErrorResponse(errorResponse.RegistrationResponse);\\n                    }\\n                    else{\\n                        baseHandleErrorResponse(errorResponse); \\n                    }\\n\\n                }\\n            }\\n        });\\n    }\\n}&quot;}\,&quot;nodeName&quot;:&quot;SCRIPTMODEL&quot;\,&quot;version&quot;:1\,&quot;enabled&quot;:true}]"
+                            jcr:primaryType="nt:unstructured"/>
+                    </submit_copy>
+                    <panel_294354864_copy
+                        jcr:created="{Date}2019-09-16T15:43:45.419+05:30"
+                        jcr:createdBy="admin"
+                        jcr:lastModified="{Date}2019-09-16T15:46:49.859+05:30"
+                        jcr:lastModifiedBy="admin"
+                        jcr:primaryType="nt:unstructured"
+                        jcr:title="MetaData"
+                        sling:resourceType="fd/af/components/panel"
+                        guideNodeClass="guidePanel"
+                        name="MetaData"
+                        textIsRich="true">
+                        <layout
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="fd/af/layouts/gridFluidLayout"
+                            columns="1"
+                            nonNavigable="{Boolean}true"
+                            toolbarPosition="Bottom"/>
+                        <items
+                            jcr:primaryType="nt:unstructured"
+                            sling:resourceType="fd/af/layouts/gridFluidLayout">
+                            <panel_205450376
+                                jcr:created="{Date}2019-09-20T12:46:37.977+05:30"
+                                jcr:createdBy="admin"
+                                jcr:lastModified="{Date}2019-11-05T22:51:06.296-05:00"
+                                jcr:lastModifiedBy="sengarx"
+                                jcr:primaryType="nt:unstructured"
+                                jcr:title="Analytics MetaData Fragment"
+                                sling:resourceType="fd/af/components/panel"
+                                guideNodeClass="guidePanel"
+                                name="Analytics-MetaData-Fragment"
+                                textIsRich="true">
+                                <layout
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="fd/af/layouts/gridFluidLayout"
+                                    columns="1"
+                                    nonNavigable="{Boolean}true"
+                                    toolbarPosition="Bottom"/>
+                                <fd:rules
+                                    fd:init="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;EVENT_CONDITION&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;COMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;FORM.guideRootPanel.MetaData.Analytics-MetaData-Fragment&quot;\,&quot;type&quot;:&quot;PANEL|AFCOMPONENT&quot;\,&quot;name&quot;:&quot;Analytics-MetaData-Fragment&quot;}}\,{&quot;nodeName&quot;:&quot;EVENT_AND_COMPARISON_OPERATOR&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;is initialized&quot;\,&quot;value&quot;:null}}\,{&quot;nodeName&quot;:&quot;PRIMITIVE_EXPRESSION&quot;\,&quot;choice&quot;:null}]}\,&quot;nested&quot;:false}\,{&quot;nodeName&quot;:&quot;Then&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;BLOCK_STATEMENTS&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;BLOCK_STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;HIDE_STATEMENT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;FORM.guideRootPanel.MetaData.Analytics-MetaData-Fragment&quot;\,&quot;displayName&quot;:&quot;Analytics MetaData Fragment&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;displayPath&quot;:&quot;FORM/guideRootPanel/MetaData/Analytics MetaData Fragment/&quot;\,&quot;name&quot;:&quot;Analytics-MetaData-Fragment&quot;}}]}}]}]}}]\,&quot;isValid&quot;:true\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nthis.visible = false;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Initialize&quot;}]"
+                                    jcr:primaryType="nt:unstructured"/>
+                                <items
+                                    jcr:primaryType="nt:unstructured"
+                                    sling:resourceType="fd/af/layouts/gridFluidLayout">
+                                    <panel_copy
+                                        jcr:lastModified="{Date}2019-09-25T05:45:39.528-04:00"
+                                        jcr:lastModifiedBy="venugax1"
+                                        jcr:primaryType="nt:unstructured"
+                                        jcr:title="Section"
+                                        sling:resourceType="fd/af/components/panel"
+                                        colspan="2"
+                                        guideNodeClass="guidePanel"
+                                        name="panel1569404718554"
+                                        textIsRich="true">
+                                        <layout
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="fd/af/layouts/gridFluidLayout"
+                                            columns="2"
+                                            nonNavigable="{Boolean}true"
+                                            toolbarPosition="Bottom"/>
+                                        <items
+                                            jcr:primaryType="nt:unstructured"
+                                            sling:resourceType="fd/af/layouts/gridFluidLayout">
+                                            <guidetextdraw_copy
+                                                jcr:lastModified="{Date}2019-09-30T23:09:15.531-05:00"
+                                                jcr:lastModifiedBy="admin"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>Please provide appropriate value in each field's default value property as per Analytics Tech Specs&lt;/p>&#xd;&#xa;&#xd;&#xa;"
+                                                colspan="2"
+                                                guideNodeClass="guideTextDraw"
+                                                name="authoringInstructionsTxt"
+                                                textIsRich="true"/>
+                                            <guidetextdraw_680983
+                                                jcr:lastModified="{Date}2019-10-16T17:07:08.526-04:00"
+                                                jcr:lastModifiedBy="sengarx"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>&lt;b>Form Name:&lt;/b>&lt;/p>&#xa;"
+                                                guideNodeClass="guideTextDraw"
+                                                name="formNameLabel"
+                                                textIsRich="true"/>
+                                            <guidetextbox
+                                                jcr:lastModified="{Date}2022-04-07T19:37:11.633Z"
+                                                jcr:lastModifiedBy="shaikx1"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextbox"
+                                                _value="Signup Lastacaft Coupon"
+                                                autofillFieldKeyword="name"
+                                                guideNodeClass="guideTextBox"
+                                                name="analyticsFormName"
+                                                textIsRich="[true,true,true]"/>
+                                            <guidetextdraw_680983_1504596841
+                                                jcr:lastModified="{Date}2019-10-16T00:21:19.581-04:00"
+                                                jcr:lastModifiedBy="sengarx"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>&lt;b>Form Category:&lt;/b>&lt;/p>&#xa;&lt;p>&lt;i>Account Management, Contact, Interactions, Quiz, Registration, Services&lt;/i>&lt;/p>&#xa;&lt;p>&amp;nbsp;&lt;/p>&#xa;"
+                                                guideNodeClass="guideTextDraw"
+                                                name="formCategoryLabel"
+                                                textIsRich="true"/>
+                                            <guidetextbox_6803414
+                                                jcr:lastModified="{Date}2022-03-07T12:55:26.770Z"
+                                                jcr:lastModifiedBy="shaikx1"
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Form Category (Analytics)"
+                                                sling:resourceType="fd/af/components/guidetextbox"
+                                                _value="Services"
+                                                autofillFieldKeyword="name"
+                                                guideNodeClass="guideTextBox"
+                                                hideTitle="true"
+                                                name="analyticsCategory"
+                                                textIsRich="[true,true,true]"/>
+                                            <guidetextdraw_680983_1305543946
+                                                jcr:lastModified="{Date}2019-10-16T00:22:38.823-04:00"
+                                                jcr:lastModifiedBy="sengarx"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>&lt;b>Form Sub-Category:&lt;/b>&lt;/p>&#xa;&lt;p>&lt;i>Password Resets,&amp;nbsp;Login,&amp;nbsp;Profile,&amp;nbsp;Representative,&amp;nbsp;Contact Us,&amp;nbsp;Polls,&amp;nbsp;Social Share,&amp;nbsp;Doctor Discussion Guide,&amp;nbsp;Dosing Guide,&amp;nbsp;Symptom Checker,&amp;nbsp;Knowledge Assessment,&amp;nbsp;Event,&amp;nbsp;More Info,&amp;nbsp;Sign Up,&amp;nbsp;Saving Card,&amp;nbsp;Benefit Verification,&amp;nbsp;Benefit Enrollments,&amp;nbsp;Medical Exception,&amp;nbsp;Injection Form,&amp;nbsp;Share a Story&lt;/i>&lt;br>&#xa;&lt;/p>&#xa;"
+                                                guideNodeClass="guideTextDraw"
+                                                name="formSubCategoryLabel"
+                                                textIsRich="true"/>
+                                            <guidetextbox_6803414_168038346
+                                                jcr:lastModified="{Date}2022-03-07T12:55:51.409Z"
+                                                jcr:lastModifiedBy="shaikx1"
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Form Sub-Category (Analytics)"
+                                                sling:resourceType="fd/af/components/guidetextbox"
+                                                _value="Benefit Enrollments"
+                                                autofillFieldKeyword="name"
+                                                enabled="{Boolean}true"
+                                                guideNodeClass="guideTextBox"
+                                                hideTitle="true"
+                                                name="analyticsSubCategory"
+                                                textIsRich="[true,true,true]"
+                                                visible="{Boolean}true"/>
+                                            <guidetextdraw_680983_636449861
+                                                jcr:lastModified="{Date}2019-10-16T17:07:21.709-04:00"
+                                                jcr:lastModifiedBy="sengarx"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>&lt;b>Form MVA Name:&lt;/b>&lt;/p>&#xa;"
+                                                guideNodeClass="guideTextDraw"
+                                                name="formMVANameLabel"
+                                                textIsRich="true"/>
+                                            <guidetextbox_copy
+                                                jcr:lastModified="{Date}2022-03-10T15:25:45.959Z"
+                                                jcr:lastModifiedBy="shaikx1"
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="MVA Name (Analytics)"
+                                                sling:resourceType="fd/af/components/guidetextbox"
+                                                _value="Signup Lastacaft Coupon"
+                                                autofillFieldKeyword="name"
+                                                guideNodeClass="guideTextBox"
+                                                hideTitle="true"
+                                                name="analyticsMVAName"
+                                                textIsRich="[true,true,true]"/>
+                                            <guidetextdraw_680983_2042552969
+                                                jcr:lastModified="{Date}2019-10-16T00:24:27.382-04:00"
+                                                jcr:lastModifiedBy="sengarx"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>&lt;b>Form MVA Type:&lt;/b>&lt;/p>&#xa;&lt;p>&lt;i>Download, Form, Link, Share, Tool, Video&lt;/i>&lt;br>&#xa;&lt;/p>&#xa;"
+                                                guideNodeClass="guideTextDraw"
+                                                name="formMVATypeLabel"
+                                                textIsRich="true"/>
+                                            <guidetextbox_6803414_1133609455
+                                                jcr:lastModified="{Date}2021-04-29T15:42:37.254Z"
+                                                jcr:lastModifiedBy="ansarisx"
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Form MVA Type (Analytics)"
+                                                sling:resourceType="fd/af/components/guidetextbox"
+                                                _value="Form"
+                                                autofillFieldKeyword="name"
+                                                guideNodeClass="guideTextBox"
+                                                hideTitle="true"
+                                                name="analyticsMVAType"
+                                                textIsRich="[true,true,true]"/>
+                                            <guidetextdraw_680983_520555767
+                                                jcr:lastModified="{Date}2019-10-16T17:07:36.015-04:00"
+                                                jcr:lastModifiedBy="sengarx"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>&lt;b>Form MVA Tier:&lt;/b>&lt;/p>&#xa;"
+                                                guideNodeClass="guideTextDraw"
+                                                name="formMVATierLabel"
+                                                textIsRich="true"/>
+                                            <guidetextbox_6803414_1376106562
+                                                jcr:lastModified="{Date}2021-04-29T15:42:50.803Z"
+                                                jcr:lastModifiedBy="ansarisx"
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Form MVA Tier (Analytics)"
+                                                sling:resourceType="fd/af/components/guidetextbox"
+                                                _value="Primary"
+                                                autofillFieldKeyword="name"
+                                                guideNodeClass="guideTextBox"
+                                                hideTitle="true"
+                                                name="analyticsMVATier"
+                                                textIsRich="[true,true,true]"/>
+                                            <guidetextdraw_680983_207471331
+                                                jcr:lastModified="{Date}2019-10-16T00:24:43.990-04:00"
+                                                jcr:lastModifiedBy="sengarx"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>&lt;b>Form MVA Category:&lt;/b>&lt;/p>&#xa;&lt;p>&lt;i>Savings Card, Insurance, Symptom Journal, Test Score Tracker, Condition Information, Doctor Discussion Guide, Dosing Information, Enrollment Form, Flashcard, Medical Exception, Patient Counseling Guide, Savings Card, Symptom Journal, Doctor Discussion Guide, Doctor Search, Dosage Calculator, Enroll,&amp;nbsp;Med Reminders, Quick Poll, Resource Request, Symptom Quiz, UGC Submission, Contact Rep, Savings Card, Social Share, App Store, More Info, Patient Resources, Share Information, Share Results, Submit a Story, Assessment Tool, Benefits Verification, Carousel, Initiation, Myth versus Fact, Workaround Quiz, Formulary Tool, Image Expand, Medical Exception, Q And A, Slider, Administration Instructions, Condition Information, Insurance, Inventory, Mechanism of Action, Patient Story, Product Overview, Program Overview, Injection Training, Other&lt;br>&#xa;&lt;/i>&lt;/p>&#xa;&lt;p>&amp;nbsp;&lt;/p>&#xa;"
+                                                guideNodeClass="guideTextDraw"
+                                                name="formMVACategoryLabel"
+                                                textIsRich="true"/>
+                                            <guidetextbox_6803414_766097721
+                                                jcr:lastModified="{Date}2022-03-10T15:26:11.614Z"
+                                                jcr:lastModifiedBy="shaikx1"
+                                                jcr:primaryType="nt:unstructured"
+                                                jcr:title="Form MVA Category (Analytics)"
+                                                sling:resourceType="fd/af/components/guidetextbox"
+                                                _value="Form|Savings Card"
+                                                autofillFieldKeyword="name"
+                                                guideNodeClass="guideTextBox"
+                                                hideTitle="true"
+                                                name="analyticsMVACategory"
+                                                textIsRich="[true,true,true]"/>
+                                            <guidetextdraw_680983_904460077
+                                                jcr:lastModified="{Date}2019-10-16T17:07:58.381-04:00"
+                                                jcr:lastModifiedBy="sengarx"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>&lt;b>Form PII Field Names for Masking:&lt;/b>&lt;/p>&#xa;"
+                                                guideNodeClass="guideTextDraw"
+                                                name="FormPIIFieldNamesforMaskingLabel"
+                                                textIsRich="true"/>
+                                            <guidetextbox_copy_co
+                                                jcr:lastModified="{Date}2022-03-10T15:23:03.351Z"
+                                                jcr:lastModifiedBy="shaikx1"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextbox"
+                                                _value="YourFirstNameTextbox,YourLastNameTextbox,YourEmailTextbox,ZipCodeTextbox"
+                                                autofillFieldKeyword="name"
+                                                enabled="{Boolean}true"
+                                                guideNodeClass="guideTextBox"
+                                                name="analyticsPIIFieldNamesForMasking"
+                                                textIsRich="[true,true,true]"
+                                                visible="{Boolean}true"/>
+                                            <guidetextdraw_680983_2002063703
+                                                jcr:lastModified="{Date}2020-12-07T10:15:58.922Z"
+                                                jcr:lastModifiedBy="narayrx2"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextdraw"
+                                                _value="&lt;p>&lt;b>Form Analytics Payload:&lt;/b>&lt;/p>&#xa;"
+                                                guideNodeClass="guideTextDraw"
+                                                name="FormAnalyticsPayload"
+                                                textIsRich="true"/>
+                                            <guidetextbox_copy_co_1824621048
+                                                jcr:created="{Date}2019-09-25T05:46:09.091-04:00"
+                                                jcr:createdBy="venugax1"
+                                                jcr:lastModified="{Date}2023-11-30T08:31:38.194Z"
+                                                jcr:lastModifiedBy="pcx"
+                                                jcr:primaryType="nt:unstructured"
+                                                sling:resourceType="fd/af/components/guidetextbox"
+                                                _value="\{   &quot;fieldseparator&quot;: &quot;|&quot;,   &quot;valueseparator&quot;: &quot;+&quot;,   &quot;formfields&quot;: [     {       &quot;formelementname&quot;: &quot;YourFirstNameTextbox&quot;,       &quot;formelementcss&quot;: &quot;&quot;,       &quot;payloadfieldname&quot;: &quot;First Name&quot;,       &quot;payloadfieldvalue&quot;: &quot;&quot;,       &quot;type&quot;: &quot;input&quot;     },     {       &quot;formelementname&quot;: &quot;YourLastNameTextbox&quot;,       &quot;formelementcss&quot;: &quot;&quot;,       &quot;payloadfieldname&quot;: &quot;Last Name&quot;,       &quot;payloadfieldvalue&quot;: &quot;&quot;,       &quot;type&quot;: &quot;input&quot;     },     {       &quot;formelementname&quot;: &quot;YourEmailTextbox&quot;,       &quot;formelementcss&quot;: &quot;&quot;,       &quot;payloadfieldname&quot;: &quot;Email Address&quot;,       &quot;payloadfieldvalue&quot;: &quot;&quot;,       &quot;type&quot;: &quot;input&quot;     },     {       &quot;formelementname&quot;: &quot;ZipCodeTextbox&quot;,       &quot;formelementcss&quot;: &quot;&quot;,       &quot;payloadfieldname&quot;: &quot;ZIP Code&quot;,       &quot;payloadfieldvalue&quot;: &quot;&quot;,       &quot;formValue&quot;: &quot;&quot;,       &quot;type&quot;: &quot;input&quot;     },     {       &quot;formelementname&quot;: &quot;marketingOptinCheckbox&quot;,       &quot;formelementcss&quot;: &quot;&quot;,       &quot;payloadfieldname&quot;: &quot;Marketing Opt-in&quot;,       &quot;payloadfieldvalue&quot;: &quot;&quot;,       &quot;formValue&quot;: &quot;text&quot;,       &quot;type&quot;: &quot;checkbox&quot;,       &quot;analyticsDefaultValue&quot;: &quot;true&quot;     },     {       &quot;formelementname&quot;: &quot;submitButton&quot;,       &quot;formelementcss&quot;: &quot;getcouponbtn&quot;,       &quot;payloadfieldname&quot;: &quot;Get Coupon&quot;,       &quot;payloadfieldvalue&quot;: &quot;&quot;,       &quot;formValue&quot;: &quot;&quot;,       &quot;type&quot;: &quot;button&quot;     }   ] }"
+                                                autofillFieldKeyword="name"
+                                                enabled="{Boolean}true"
+                                                guideNodeClass="guideTextBox"
+                                                multiLine="true"
+                                                name="analyticspayloadhiddenfield"
+                                                textIsRich="[true,true,true]"
+                                                visible="{Boolean}true">
+                                                <fd:rules
+                                                    fd:visible="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VISIBLE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;guide.guideRootPanel.MetaData.Analytics-MetaData-Fragment.panel1569404718554.analyticspayloadhiddenfield&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;name&quot;:&quot;analyticspayloadhiddenfield&quot;}}\,{&quot;nodeName&quot;:&quot;When&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITIONORALWAYS&quot;\,&quot;choice&quot;:null}\,{&quot;nodeName&quot;:&quot;Else&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;DONOTHING_OR_SHOW&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;Show&quot;\,&quot;value&quot;:null}}]}}]\,&quot;isValid&quot;:true\,&quot;enabled&quot;:true\,&quot;version&quot;:1\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nfalse;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Visibility&quot;\,&quot;ruleType&quot;:&quot;&quot;\,&quot;description&quot;:&quot;&quot;}]"
+                                                    jcr:primaryType="nt:unstructured"/>
+                                                <fd:scripts jcr:primaryType="nt:unstructured"/>
+                                            </guidetextbox_copy_co_1824621048>
+                                        </items>
+                                        <fd:rules
+                                            fd:visible="[{&quot;nodeName&quot;:&quot;ROOT&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;STATEMENT&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;VISIBLE_EXPRESSION&quot;\,&quot;items&quot;:[{&quot;nodeName&quot;:&quot;AFCOMPONENT&quot;\,&quot;value&quot;:{&quot;id&quot;:&quot;FORM.guideRootPanel.panel1569404718554&quot;\,&quot;displayName&quot;:&quot;Section&quot;\,&quot;type&quot;:&quot;AFCOMPONENT&quot;\,&quot;displayPath&quot;:&quot;FORM/guideRootPanel/Section/&quot;\,&quot;name&quot;:&quot;panel1569404718554&quot;}}\,{&quot;nodeName&quot;:&quot;When&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;CONDITIONORALWAYS&quot;\,&quot;choice&quot;:null}\,{&quot;nodeName&quot;:&quot;Else&quot;\,&quot;value&quot;:null}\,{&quot;nodeName&quot;:&quot;DONOTHING_OR_SHOW&quot;\,&quot;choice&quot;:{&quot;nodeName&quot;:&quot;Show&quot;\,&quot;value&quot;:null}}]}}]\,&quot;isValid&quot;:true\,&quot;script&quot;:&quot;/**\\n\\n * This is a machine-generated code for the rule.\\n * If you modify it in the code editor\, you will not be able to view and edit the rule in the visual editor.\\n */\\n\\nfalse;\\n\\n&quot;\,&quot;eventName&quot;:&quot;Visibility&quot;}]"
+                                            jcr:primaryType="nt:unstructured"/>
+                                    </panel_copy>
+                                </items>
+                            </panel_205450376>
+                        </items>
+                    </panel_294354864_copy>
+                </items>
+                <fd:rules jcr:primaryType="nt:unstructured"/>
+                <fd:scripts
+                    fd:init="[{&quot;script&quot;:{&quot;field&quot;:&quot;guide.guideRootPanel&quot;\,&quot;event&quot;:&quot;Initialize&quot;\,&quot;model&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;}\,&quot;content&quot;:&quot;console.log(\\&quot;Loading Analytics\\&quot;);\\ndocument.write('\\\\x3Cscript type=\\&quot;text/javascript\\&quot; src=\\&quot;https://assets.adobedtm.com/acb96670c057/48663f28f53f/launch-450e00021d4f.min.js\\&quot; async>\\\\x3C/script>');\\nconsole.log('Calling Analytics');\\nsendAnalyticsData();&quot;}\,&quot;nodeName&quot;:&quot;SCRIPTMODEL&quot;\,&quot;version&quot;:1\,&quot;enabled&quot;:true}]"
+                    fd:valueCommit="[{&quot;script&quot;:{&quot;field&quot;:&quot;guide.guideRootPanel&quot;\,&quot;event&quot;:&quot;Value Commit&quot;\,&quot;model&quot;:{&quot;nodeName&quot;:&quot;EVENT_SCRIPTS&quot;}\,&quot;content&quot;:&quot;console.log(\\&quot;Loading Analytics\\&quot;);\\ndocument.write('\\\\x3Cscript type=\\&quot;text/javascript\\&quot; src=\\&quot;https://assets.adobedtm.com/acb96670c057/48663f28f53f/launch-450e00021d4f.min.js\\&quot; async\\&quot;>\\\\x3C/script>');\\nconsole.log('Calling Analytics');\\nsendAnalyticsData();&quot;}\,&quot;nodeName&quot;:&quot;SCRIPTMODEL&quot;\,&quot;version&quot;:1\,&quot;enabled&quot;:true}]"
+                    jcr:primaryType="nt:unstructured"/>
+            </rootPanel>
+            <autoSaveInfo
+                jcr:primaryType="nt:unstructured"
+                metadataselector="global"/>
+            <signerInfo
+                jcr:primaryType="nt:unstructured"
+                firstSignerFormFiller="false"
+                workflowType="SEQUENTIAL">
+                <signer0
+                    jcr:primaryType="nt:unstructured"
+                    countryCode="undefined"
+                    countryCodeSource="form"
+                    email="undefined"
+                    emailSource="form"
+                    phone="undefined"
+                    phoneSource="form"
+                    securityOption="NONE"
+                    signerTitle="Signer One"/>
+            </signerInfo>
+        </guideContainer>
+    </jcr:content>
+</jcr:root>

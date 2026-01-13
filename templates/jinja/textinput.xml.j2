@@ -1,0 +1,66 @@
+{# 
+  Jinja2 Template: Text Input Component
+  Transforms AEM Forms 6.5 guidetextbox to CS textinput
+  
+  Input variables:
+    - name: Component name
+    - title: jcr:title value
+    - dataRef: Converted data reference ($.path.format)
+    - cssClass: CSS class (converted from css)
+    - required: Required flag (converted from mandatory)
+    - maxLength: Max length (converted from maxChars)
+    - mandatoryMessage: Validation message
+    - validateExpMessage: Validation expression message
+    - validationExpression: Validation expression (optional)
+    - visible: Visibility flag
+    - enabled: Enabled flag
+#}
+<{{ node_name | default('textinput') }}
+    jcr:primaryType="nt:unstructured"
+    jcr:title="{{ title }}"
+    sling:resourceType="{{ resource_type | default('abbviecloudforms/components/adaptiveForm/textinput') }}"
+    {% if cssClass %}cssClass="{{ cssClass }}"{% endif %}
+    {% if dataRef %}dataRef="{{ dataRef }}"{% endif %}
+    enabled="{{ enabled | default('{Boolean}true') }}"
+    fieldType="text-input"
+    hideTitle="{{ hideTitle | default('false') }}"
+    {% if mandatoryMessage %}mandatoryMessage="{{ mandatoryMessage }}"{% endif %}
+    {% if maxLength %}maxLength="{{ maxLength | replace('{Long}', '') }}"{% endif %}
+    name="{{ name }}"
+    readOnly="{{ readOnly | default('{Boolean}false') }}"
+    {% if required %}required="{{ required }}"{% endif %}
+    textIsRich="[true,true,true]"
+    unboundFormElement="{{ unboundFormElement | default('{Boolean}false') }}"
+    {% if validateExpMessage %}validateExpMessage="{{ validateExpMessage }}"{% endif %}
+    {% if validationExpression %}validationExpression="{{ validationExpression }}"{% endif %}
+    visible="{{ visible | default('{Boolean}true') }}">
+    {% if responsive %}
+    <cq:responsive jcr:primaryType="nt:unstructured">
+        {% if responsive.default %}
+        <default
+            jcr:primaryType="nt:unstructured"
+            offset="{{ responsive.default.offset | default('0') }}"
+            width="{{ responsive.default.width | default('12') }}"/>
+        {% endif %}
+        {% if responsive.phone %}
+        <phone
+            jcr:primaryType="nt:unstructured"
+            offset="{{ responsive.phone.offset | default('0') }}"
+            width="{{ responsive.phone.width | default('12') }}"/>
+        {% endif %}
+        {% if responsive.tablet %}
+        <tablet
+            jcr:primaryType="nt:unstructured"
+            offset="{{ responsive.tablet.offset | default('0') }}"
+            width="{{ responsive.tablet.width | default('6') }}"/>
+        {% endif %}
+    </cq:responsive>
+    {% endif %}
+    {% if rules %}
+    <fd:rules
+        jcr:primaryType="nt:unstructured"
+        {% if rules.validate %}fd:validate="{{ rules.validate }}"{% endif %}
+        validationStatus="valid"/>
+    <fd:events jcr:primaryType="nt:unstructured"/>
+    {% endif %}
+</{{ node_name | default('textinput') }}>
